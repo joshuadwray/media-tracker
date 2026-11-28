@@ -1,20 +1,20 @@
-# Media tracker report — 2026-11-28 04:40 UTC
+# Media tracker report — 2026-11-28 20:51 UTC
 
 ## New sightings (0)
 - nothing new this run
 
-## All current sightings (43)
+## All current sightings (42)
 - **Partita — Kingsolver**
   - reading: ebook in cloudLibrary catalog (Lewisville) — 0/1 available, 1 hold (~6 wk) · Kingsolver, Barbara
     - also: print book in denton library catalog — all 9 out, 21 holds
-    - also: ebook in Libby catalog (Fort Worth) — 0/22 available, 174 holds (~4 mo)
+    - also: ebook in Libby catalog (Fort Worth) — 0/22 available, 175 holds (~4 mo)
     - also: ebook in cloudLibrary catalog (Denton) — 0/4 available, 25 holds (~5 mo)
     - also: print book in Lewisville library catalog — all 3 out, 27 holds · Lucky Day copy, currently out
-    - also: ebook in Libby catalog (Houston) — 0/15 available, 437 holds (~1.1 yr)
-  - listening: audiobook in cloudLibrary catalog (Lewisville) — 0/1 available, 2 holds (~2 mo) · Kingsolver, Barbara, Tusing, Megan
-    - also: audiobook in Libby catalog (Fort Worth) — 0/17 available, 152 holds (~4 mo)
+    - also: ebook in Libby catalog (Houston) — 0/15 available, 442 holds (~1.1 yr)
+  - listening: audiobook in cloudLibrary catalog (Lewisville) — 0/1 available, 3 holds (~3 mo) · Kingsolver, Barbara, Tusing, Megan
+    - also: audiobook in Libby catalog (Fort Worth) — 0/17 available, 148 holds (~4 mo)
     - also: audiobook in Libby catalog (Houston) — 0/15 available, 419 holds (~1.1 yr)
-  - sync: gap 21d > 21d loan — suspend the reading hold ~21d for listening
+  - sync: gap 42d > 21d loan — suspend the reading hold ~42d for listening
 - **We Were Forbidden — Harpman, Jacqueline, Schwartz, Ros**
   - reading: print book in Lewisville library catalog — 1 on shelf · Harpman, Jacqueline, author.
 - **paper tiger (2026)**
@@ -60,8 +60,6 @@
 - **Oasis: Don't Look Back in Anger (2026)**
   - "Oasis: Don't Look Back in Anger" now streaming on Disney Plus
   - "Oasis: Don't Look Back in Anger" now streaming on Hulu
-- **All of a Sudden (2026)**
-  - "All of a Sudden" available to buy (Fandango At Home)
 - **The Further Mis-Adventures of Cliff Booth (2026)**
   - "The Further Mis-Adventures of Cliff Booth" digital release: 2026-12-23
 - **Whalefall (2026)**
@@ -82,13 +80,13 @@
 - ✅ `inwood`: 2 observation(s)
 - ✅ `advance-screenings`: 1 observation(s)
 - ✅ `cinemark`: 0 observation(s)
-- ❌ `amc` (failing 79d, 167 runs): RuntimeError: AMC Stonebriar 24: HTTP 403; AMC Grapevine Mills 30: HTTP 403; AMC Northpark 15: HTTP 403
-- ✅ `tmdb-streaming`: 18 observation(s)
+- ❌ `amc` (failing 79d, 168 runs): RuntimeError: AMC Stonebriar 24: HTTP 403; AMC Grapevine Mills 30: HTTP 403; AMC Northpark 15: HTTP 403
+- ✅ `tmdb-streaming`: 17 observation(s)
 
 ## Still looking (4)
 On the watchlist, not matched at any source yet. This is the normal resting place for a new or forthcoming title: it waits here until a library buys a copy or a theater books a date.
-- Attention-Seeking Behavior: A Novel — Varfis-van Warmelo, Aea — waiting 131d · nothing this whole time, so check the spelling
-- Peck and Peck — Garmus — waiting 109d · nothing this whole time, so check the spelling
-- Artificial (2026) — waiting 78d
-- Tender Loving Care (2026) — waiting 78d
+- Attention-Seeking Behavior: A Novel — Varfis-van Warmelo, Aea — waiting 132d · nothing this whole time, so check the spelling
+- Peck and Peck — Garmus — waiting 110d · nothing this whole time, so check the spelling
+- Artificial (2026) — waiting 79d
+- Tender Loving Care (2026) — waiting 79d
 
