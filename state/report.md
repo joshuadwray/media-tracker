@@ -1,20 +1,20 @@
-# Media tracker report — 2026-11-28 20:51 UTC
+# Media tracker report — 2026-11-29 03:38 UTC
 
 ## New sightings (0)
 - nothing new this run
 
 ## All current sightings (42)
 - **Partita — Kingsolver**
-  - reading: ebook in cloudLibrary catalog (Lewisville) — 0/1 available, 1 hold (~6 wk) · Kingsolver, Barbara
-    - also: print book in denton library catalog — all 9 out, 21 holds
-    - also: ebook in Libby catalog (Fort Worth) — 0/22 available, 175 holds (~4 mo)
-    - also: ebook in cloudLibrary catalog (Denton) — 0/4 available, 25 holds (~5 mo)
+  - reading: print book in denton library catalog — all 9 out, 21 holds · Kingsolver, Barbara
+    - also: ebook in cloudLibrary catalog (Lewisville) — 0/1 available, 2 holds (~2 mo)
+    - also: ebook in Libby catalog (Fort Worth) — 0/22 available, 174 holds (~4 mo)
+    - also: ebook in cloudLibrary catalog (Denton) — 0/4 available, 24 holds (~4 mo)
     - also: print book in Lewisville library catalog — all 3 out, 27 holds · Lucky Day copy, currently out
-    - also: ebook in Libby catalog (Houston) — 0/15 available, 442 holds (~1.1 yr)
+    - also: ebook in Libby catalog (Houston) — 0/15 available, 441 holds (~1.1 yr)
   - listening: audiobook in cloudLibrary catalog (Lewisville) — 0/1 available, 3 holds (~3 mo) · Kingsolver, Barbara, Tusing, Megan
     - also: audiobook in Libby catalog (Fort Worth) — 0/17 available, 148 holds (~4 mo)
-    - also: audiobook in Libby catalog (Houston) — 0/15 available, 419 holds (~1.1 yr)
-  - sync: gap 42d > 21d loan — suspend the reading hold ~42d for listening
+    - also: audiobook in Libby catalog (Houston) — 0/15 available, 420 holds (~1.1 yr)
+  - sync: gap 32d > 21d loan — suspend the reading hold ~32d for listening
 - **We Were Forbidden — Harpman, Jacqueline, Schwartz, Ros**
   - reading: print book in Lewisville library catalog — 1 on shelf · Harpman, Jacqueline, author.
 - **paper tiger (2026)**
@@ -39,7 +39,7 @@
   - Angelika Dallas: "DUNE: PART THREE INSIDER SCREENING" playing at Angelika Dallas (2026-12-15)
     - also: "DUNE: PART THREE" playing at Angelika Dallas (2026-12-17, 2026-12-18, 2026-12-19, 2026-12-20)
 - **wild horse nine (2026)**
-  - Angelika Dallas: "WILD HORSE NINE" playing at Angelika Dallas (2026-11-28, 2026-11-29, 2026-11-30, 2026-12-01)
+  - Angelika Dallas: "WILD HORSE NINE" playing at Angelika Dallas (2026-11-29, 2026-11-30, 2026-12-01, 2026-12-02)
 - **la bola negra**
   - Landmark Inwood Theatre, Dallas: "La Bola Negra" playing at Landmark Inwood Theatre, Dallas (since 2026-11-20)
   - "la bola negra" digital release: 2026-12-02
@@ -80,7 +80,7 @@
 - ✅ `inwood`: 2 observation(s)
 - ✅ `advance-screenings`: 1 observation(s)
 - ✅ `cinemark`: 0 observation(s)
-- ❌ `amc` (failing 79d, 168 runs): RuntimeError: AMC Stonebriar 24: HTTP 403; AMC Grapevine Mills 30: HTTP 403; AMC Northpark 15: HTTP 403
+- ❌ `amc` (failing 80d, 169 runs): RuntimeError: AMC Stonebriar 24: HTTP 403; AMC Grapevine Mills 30: HTTP 403; AMC Northpark 15: HTTP 403
 - ✅ `tmdb-streaming`: 17 observation(s)
 
 ## Still looking (4)
