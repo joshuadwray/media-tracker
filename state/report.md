@@ -1,28 +1,28 @@
-# Media tracker report — 2026-11-29 03:38 UTC
+# Media tracker report — 2026-11-29 21:14 UTC
 
 ## New sightings (0)
 - nothing new this run
 
 ## All current sightings (42)
 - **Partita — Kingsolver**
-  - reading: print book in denton library catalog — all 9 out, 21 holds · Kingsolver, Barbara
+  - reading: print book in denton library catalog — all 9 out, 20 holds · Kingsolver, Barbara
     - also: ebook in cloudLibrary catalog (Lewisville) — 0/1 available, 2 holds (~2 mo)
-    - also: ebook in Libby catalog (Fort Worth) — 0/22 available, 174 holds (~4 mo)
+    - also: ebook in Libby catalog (Fort Worth) — 0/22 available, 172 holds (~4 mo)
     - also: ebook in cloudLibrary catalog (Denton) — 0/4 available, 24 holds (~4 mo)
     - also: print book in Lewisville library catalog — all 3 out, 27 holds · Lucky Day copy, currently out
-    - also: ebook in Libby catalog (Houston) — 0/15 available, 441 holds (~1.1 yr)
+    - also: ebook in Libby catalog (Houston) — 0/15 available, 436 holds (~1.1 yr)
   - listening: audiobook in cloudLibrary catalog (Lewisville) — 0/1 available, 3 holds (~3 mo) · Kingsolver, Barbara, Tusing, Megan
-    - also: audiobook in Libby catalog (Fort Worth) — 0/17 available, 148 holds (~4 mo)
+    - also: audiobook in Libby catalog (Fort Worth) — 0/17 available, 150 holds (~4 mo)
     - also: audiobook in Libby catalog (Houston) — 0/15 available, 420 holds (~1.1 yr)
-  - sync: gap 32d > 21d loan — suspend the reading hold ~32d for listening
+  - sync: gap 35d > 21d loan — suspend the reading hold ~35d for listening
 - **We Were Forbidden — Harpman, Jacqueline, Schwartz, Ros**
   - reading: print book in Lewisville library catalog — 1 on shelf · Harpman, Jacqueline, author.
 - **paper tiger (2026)**
-  - Angelika Dallas: "PAPER TIGER" playing at Angelika Dallas (2026-11-28, 2026-11-29, 2026-11-30, 2026-12-01)
+  - Angelika Dallas: "PAPER TIGER" playing at Angelika Dallas (2026-11-29, 2026-11-30, 2026-12-01, 2026-12-02)
   - The Modern (Magnolia at the Modern): "paper tiger" mentioned on The Modern (Magnolia at the Modern)
   - Texas Theatre: "paper tiger" mentioned on Texas Theatre
 - **club kid (2026)**
-  - Angelika Dallas: "CLUB KID" playing at Angelika Dallas (2026-11-28, 2026-11-29, 2026-11-30, 2026-12-01)
+  - Angelika Dallas: "CLUB KID" playing at Angelika Dallas (2026-11-29, 2026-11-30, 2026-12-01, 2026-12-02)
   - Texas Theatre: "club kid" mentioned on Texas Theatre
 - **fjord (2026)**
   - The Modern (Magnolia at the Modern): "fjord" mentioned on The Modern (Magnolia at the Modern)
@@ -33,7 +33,7 @@
 - **The Debut (2026)**
   - Angelika Dallas: "THE DEBUT" playing at Angelika Dallas (2026-12-24, 2026-12-25, 2026-12-26, 2026-12-27)
 - **Elsinore (2026)**
-  - Angelika Dallas: "ELSINORE" playing at Angelika Dallas (2026-11-28, 2026-11-29, 2026-11-30, 2026-12-01)
+  - Angelika Dallas: "ELSINORE" playing at Angelika Dallas (2026-11-29, 2026-11-30, 2026-12-01, 2026-12-02)
 - **dune part 3 (2026)**
   - Cinemark 17 and IMAX: "Dune: Part Three" free advance screening at Cinemark 17 and IMAX, Tue Dec 8 7:30 pm
   - Angelika Dallas: "DUNE: PART THREE INSIDER SCREENING" playing at Angelika Dallas (2026-12-15)
@@ -80,13 +80,13 @@
 - ✅ `inwood`: 2 observation(s)
 - ✅ `advance-screenings`: 1 observation(s)
 - ✅ `cinemark`: 0 observation(s)
-- ❌ `amc` (failing 80d, 169 runs): RuntimeError: AMC Stonebriar 24: HTTP 403; AMC Grapevine Mills 30: HTTP 403; AMC Northpark 15: HTTP 403
+- ❌ `amc` (failing 80d, 170 runs): RuntimeError: AMC Stonebriar 24: HTTP 403; AMC Grapevine Mills 30: HTTP 403; AMC Northpark 15: HTTP 403
 - ✅ `tmdb-streaming`: 17 observation(s)
 
 ## Still looking (4)
 On the watchlist, not matched at any source yet. This is the normal resting place for a new or forthcoming title: it waits here until a library buys a copy or a theater books a date.
-- Attention-Seeking Behavior: A Novel — Varfis-van Warmelo, Aea — waiting 132d · nothing this whole time, so check the spelling
-- Peck and Peck — Garmus — waiting 110d · nothing this whole time, so check the spelling
-- Artificial (2026) — waiting 79d
-- Tender Loving Care (2026) — waiting 79d
+- Attention-Seeking Behavior: A Novel — Varfis-van Warmelo, Aea — waiting 133d · nothing this whole time, so check the spelling
+- Peck and Peck — Garmus — waiting 111d · nothing this whole time, so check the spelling
+- Artificial (2026) — waiting 80d
+- Tender Loving Care (2026) — waiting 80d
 
