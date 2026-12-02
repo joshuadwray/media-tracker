@@ -1,45 +1,44 @@
-# Media tracker report — 2026-12-01 03:44 UTC
+# Media tracker report — 2026-12-02 11:45 UTC
 
 ## New sightings (1)
-- **Partita — Kingsolver**: large print book in Lewisville library catalog — 1 on shelf — [link](https://lewp.ent.sirsi.net/client/en_US/default/search/detailnonmodal/ent:$002f$002fSD_ILS$002f0$002fSD_ILS:431787/one)
+- **Digger (2026)**: "Digger" digital release: 2027-12-29 — [link](https://www.themoviedb.org/movie/1248832)
 
 ## All current sightings (41)
 - **Partita — Kingsolver**
   - reading: large print book in Lewisville library catalog — 1 on shelf · Kingsolver, Barbara, author.
     - also: print book in denton library catalog — all 9 out, 21 holds
     - also: ebook in cloudLibrary catalog (Lewisville) — 0/1 available, 2 holds (~2 mo)
-    - also: ebook in Libby catalog (Fort Worth) — 0/22 available, 175 holds (~4 mo)
-    - also: ebook in cloudLibrary catalog (Denton) — 0/4 available, 23 holds (~4 mo)
+    - also: ebook in Libby catalog (Fort Worth) — 0/22 available, 172 holds (~4 mo)
+    - also: ebook in cloudLibrary catalog (Denton) — 0/4 available, 22 holds (~4 mo)
     - also: print book in Lewisville library catalog — all 3 out, 27 holds · Lucky Day copy, currently out
-    - also: ebook in Libby catalog (Houston) — 0/15 available, 438 holds (~1.1 yr)
+    - also: ebook in Libby catalog (Houston) — 0/15 available, 445 holds (~1.1 yr)
   - listening: audiobook in Libby catalog (Fort Worth) — 0/17 available, 149 holds (~4 mo) · Barbara Kingsolver
     - also: audiobook in cloudLibrary catalog (Lewisville) — 0/1 available, 5 holds (~4 mo)
-    - also: audiobook in Libby catalog (Houston) — 0/15 available, 419 holds (~1.1 yr)
+    - also: audiobook in Libby catalog (Houston) — 0/15 available, 428 holds (~1.1 yr)
   - sync: gap 124d > 14d loan — suspend the reading hold ~124d for listening
 - **We Were Forbidden — Harpman, Jacqueline, Schwartz, Ros**
   - reading: print book in Lewisville library catalog — 1 on shelf · Harpman, Jacqueline, author.
 - **paper tiger (2026)**
-  - Angelika Dallas: "PAPER TIGER" playing at Angelika Dallas (2026-12-01, 2026-12-02, 2026-12-03, 2026-12-04)
+  - Angelika Dallas: "PAPER TIGER" playing at Angelika Dallas (2026-12-02, 2026-12-03, 2026-12-04, 2026-12-05)
   - The Modern (Magnolia at the Modern): "paper tiger" mentioned on The Modern (Magnolia at the Modern)
   - Texas Theatre: "paper tiger" mentioned on Texas Theatre
 - **club kid (2026)**
-  - Angelika Dallas: "CLUB KID" playing at Angelika Dallas (2026-12-01, 2026-12-02, 2026-12-03, 2026-12-04)
+  - Angelika Dallas: "CLUB KID" playing at Angelika Dallas (2026-12-02, 2026-12-03, 2026-12-04, 2026-12-05)
   - Texas Theatre: "club kid" mentioned on Texas Theatre
 - **Behemoth! (2026)**
   - Angelika Dallas: "BEHEMOTH!" playing at Angelika Dallas (2026-12-03, 2026-12-04, 2026-12-05, 2026-12-06)
 - **The Debut (2026)**
   - Angelika Dallas: "THE DEBUT" playing at Angelika Dallas (2026-12-24, 2026-12-25, 2026-12-26, 2026-12-27)
 - **Elsinore (2026)**
-  - Angelika Dallas: "ELSINORE" playing at Angelika Dallas (2026-12-01, 2026-12-02, 2026-12-03, 2026-12-04)
+  - Angelika Dallas: "ELSINORE" playing at Angelika Dallas (2026-12-02, 2026-12-03, 2026-12-04, 2026-12-05)
 - **dune part 3 (2026)**
   - Cinemark 17 and IMAX: "Dune: Part Three" free advance screening at Cinemark 17 and IMAX, Tue Dec 8 7:30 pm
   - Angelika Dallas: "DUNE: PART THREE INSIDER SCREENING" playing at Angelika Dallas (2026-12-15)
     - also: "DUNE: PART THREE" playing at Angelika Dallas (2026-12-17, 2026-12-18, 2026-12-19, 2026-12-20)
 - **wild horse nine (2026)**
-  - Angelika Dallas: "WILD HORSE NINE" playing at Angelika Dallas (2026-12-01, 2026-12-02, 2026-12-03, 2026-12-04)
+  - Angelika Dallas: "WILD HORSE NINE" playing at Angelika Dallas (2026-12-02, 2026-12-03, 2026-12-04, 2026-12-05)
 - **la bola negra**
   - Landmark Inwood Theatre, Dallas: "La Bola Negra" playing at Landmark Inwood Theatre, Dallas (since 2026-11-20)
-  - "la bola negra" digital release: 2026-12-02
 - **Ink (2026)**
   - Landmark Inwood Theatre, Dallas: "Ink" booked at Landmark Inwood Theatre, Dallas from 2026-12-11
   - "Ink" digital release: 2027-01-08
@@ -57,6 +56,8 @@
 - **Oasis: Don't Look Back in Anger (2026)**
   - "Oasis: Don't Look Back in Anger" now streaming on Disney Plus
   - "Oasis: Don't Look Back in Anger" now streaming on Hulu
+- **Digger (2026)**
+  - "Digger" digital release: 2027-12-29
 - **The Further Mis-Adventures of Cliff Booth (2026)**
   - "The Further Mis-Adventures of Cliff Booth" digital release: 2026-12-23
 - **teenage sex and death at camp miasma (2026)**
@@ -78,13 +79,13 @@
 - ✅ `inwood`: 2 observation(s)
 - ✅ `advance-screenings`: 1 observation(s)
 - ✅ `cinemark`: 0 observation(s)
-- ❌ `amc` (failing 82d, 172 runs): RuntimeError: AMC Stonebriar 24: HTTP 403; AMC Grapevine Mills 30: HTTP 403; AMC Northpark 15: HTTP 403
+- ❌ `amc` (failing 83d, 173 runs): RuntimeError: AMC Stonebriar 24: HTTP 403; AMC Grapevine Mills 30: HTTP 403; AMC Northpark 15: HTTP 403
 - ✅ `tmdb-streaming`: 16 observation(s)
 
 ## Still looking (4)
 On the watchlist, not matched at any source yet. This is the normal resting place for a new or forthcoming title: it waits here until a library buys a copy or a theater books a date.
-- Attention-Seeking Behavior: A Novel — Varfis-van Warmelo, Aea — waiting 134d · nothing this whole time, so check the spelling
-- Peck and Peck — Garmus — waiting 112d · nothing this whole time, so check the spelling
-- Artificial (2026) — waiting 81d
-- Tender Loving Care (2026) — waiting 81d
+- Attention-Seeking Behavior: A Novel — Varfis-van Warmelo, Aea — waiting 135d · nothing this whole time, so check the spelling
+- Peck and Peck — Garmus — waiting 113d · nothing this whole time, so check the spelling
+- Artificial (2026) — waiting 82d
+- Tender Loving Care (2026) — waiting 82d
 
