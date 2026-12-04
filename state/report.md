@@ -1,20 +1,20 @@
-# Media tracker report — 2026-12-04 11:30 UTC
+# Media tracker report — 2026-12-04 21:27 UTC
 
 ## New sightings (0)
 - nothing new this run
 
-## All current sightings (45)
+## All current sightings (44)
 - **Partita — Kingsolver**
   - reading: large print book in Lewisville library catalog — 1 on shelf · Kingsolver, Barbara, author.
-    - also: ebook in cloudLibrary catalog (Lewisville) — 0/1 available, 2 holds (~2 mo)
     - also: print book in denton library catalog — all 7 out, 21 holds
-    - also: ebook in Libby catalog (Fort Worth) — 0/22 available, 172 holds (~4 mo)
+    - also: ebook in cloudLibrary catalog (Lewisville) — 0/1 available, 3 holds (~3 mo)
+    - also: ebook in Libby catalog (Fort Worth) — 0/22 available, 174 holds (~4 mo)
     - also: ebook in cloudLibrary catalog (Denton) — 0/4 available, 22 holds (~4 mo)
-    - also: print book in Lewisville library catalog — all 3 out, 27 holds · Lucky Day copy, currently out
-    - also: ebook in Libby catalog (Houston) — 0/15 available, 452 holds (~1.2 yr)
+    - also: print book in Lewisville library catalog — all 3 out, 26 holds · Lucky Day copy, currently out
+    - also: ebook in Libby catalog (Houston) — 0/15 available, 454 holds (~1.2 yr)
   - listening: audiobook in Libby catalog (Fort Worth) — 0/17 available, 145 holds (~4 mo) · Barbara Kingsolver
     - also: audiobook in cloudLibrary catalog (Lewisville) — 0/1 available, 8 holds (~6 mo)
-    - also: audiobook in Libby catalog (Houston) — 0/15 available, 436 holds (~1.1 yr)
+    - also: audiobook in Libby catalog (Houston) — 0/15 available, 440 holds (~1.1 yr)
   - sync: gap 121d > 14d loan — suspend the reading hold ~121d for listening
 - **We Were Forbidden — Harpman, Jacqueline, Schwartz, Ros**
   - reading: print book in Lewisville library catalog — 1 on shelf · Harpman, Jacqueline, author.
@@ -39,7 +39,7 @@
 - **wild horse nine (2026)**
   - Angelika Dallas: "WILD HORSE NINE" playing at Angelika Dallas (2026-12-04, 2026-12-05, 2026-12-06, 2026-12-07)
 - **la bola negra**
-  - Landmark Inwood Theatre, Dallas: "La Bola Negra" playing at Landmark Inwood Theatre, Dallas (since 2026-11-20)
+  - Landmark Inwood Theatre, Dallas: "La Bola Negra" playing at Landmark Inwood Theatre, Dallas (since 2026-11-27)
   - "la bola negra" now streaming on Netflix
 - **Ink (2026)**
   - Landmark Inwood Theatre, Dallas: "Ink" booked at Landmark Inwood Theatre, Dallas from 2026-12-11
@@ -59,7 +59,6 @@
   - "Oasis: Don't Look Back in Anger" now streaming on Disney Plus
   - "Oasis: Don't Look Back in Anger" now streaming on Hulu
 - **Digger (2026)**
-  - "Digger" available to buy (Fandango At Home)
   - "Digger" digital release: 2026-12-29
 - **The Further Mis-Adventures of Cliff Booth (2026)**
   - "The Further Mis-Adventures of Cliff Booth" digital release: 2026-12-23
@@ -85,13 +84,13 @@
 - ✅ `inwood`: 2 observation(s)
 - ✅ `advance-screenings`: 1 observation(s)
 - ✅ `cinemark`: 0 observation(s)
-- ❌ `amc` (failing 85d, 175 runs): RuntimeError: AMC Stonebriar 24: HTTP 403; AMC Grapevine Mills 30: HTTP 403; AMC Northpark 15: HTTP 403
-- ✅ `tmdb-streaming`: 20 observation(s)
+- ❌ `amc` (failing 85d, 176 runs): RuntimeError: AMC Stonebriar 24: HTTP 403; AMC Grapevine Mills 30: HTTP 403; AMC Northpark 15: HTTP 403
+- ✅ `tmdb-streaming`: 19 observation(s)
 
 ## Still looking (4)
 On the watchlist, not matched at any source yet. This is the normal resting place for a new or forthcoming title: it waits here until a library buys a copy or a theater books a date.
-- Attention-Seeking Behavior: A Novel — Varfis-van Warmelo, Aea — waiting 137d · nothing this whole time, so check the spelling
-- Peck and Peck — Garmus — waiting 115d · nothing this whole time, so check the spelling
-- Artificial (2026) — waiting 84d
-- Tender Loving Care (2026) — waiting 84d
+- Attention-Seeking Behavior: A Novel — Varfis-van Warmelo, Aea — waiting 138d · nothing this whole time, so check the spelling
+- Peck and Peck — Garmus — waiting 116d · nothing this whole time, so check the spelling
+- Artificial (2026) — waiting 85d
+- Tender Loving Care (2026) — waiting 85d
 
