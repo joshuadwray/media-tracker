@@ -1,26 +1,27 @@
-# Media tracker report — 2026-12-05 04:12 UTC
+# Media tracker report — 2026-12-05 21:16 UTC
 
-## New sightings (0)
-- nothing new this run
+## New sightings (1)
+- **club kid (2026)**: "club kid" available to buy (Fandango At Home) — [link](https://www.themoviedb.org/movie/1585239)
 
-## All current sightings (44)
+## All current sightings (45)
 - **Partita — Kingsolver**
   - reading: large print book in Lewisville library catalog — 1 on shelf · Kingsolver, Barbara, author.
     - also: print book in denton library catalog — all 7 out, 19 holds
     - also: ebook in cloudLibrary catalog (Lewisville) — 0/1 available, 4 holds (~4 mo)
-    - also: ebook in Libby catalog (Fort Worth) — 0/22 available, 172 holds (~4 mo)
+    - also: ebook in Libby catalog (Fort Worth) — 0/22 available, 165 holds (~4 mo)
     - also: ebook in cloudLibrary catalog (Denton) — 0/4 available, 23 holds (~4 mo)
     - also: print book in Lewisville library catalog — all 3 out, 26 holds · Lucky Day copy, currently out
-    - also: ebook in Libby catalog (Houston) — 0/15 available, 455 holds (~1.2 yr)
-  - listening: audiobook in Libby catalog (Fort Worth) — 0/21 available, 141 holds (~3 mo) · Barbara Kingsolver
-    - also: audiobook in cloudLibrary catalog (Lewisville) — 0/1 available, 8 holds (~6 mo)
-    - also: audiobook in Libby catalog (Houston) — 0/15 available, 440 holds (~1.1 yr)
-  - sync: gap 95d > 14d loan — suspend the reading hold ~95d for listening
+    - also: ebook in Libby catalog (Houston) — 0/15 available, 456 holds (~1.2 yr)
+  - listening: audiobook in Libby catalog (Fort Worth) — 0/21 available, 144 holds (~3 mo) · Barbara Kingsolver
+    - also: audiobook in cloudLibrary catalog (Lewisville) — 0/1 available, 7 holds (~6 mo)
+    - also: audiobook in Libby catalog (Houston) — 0/15 available, 443 holds (~1.1 yr)
+  - sync: gap 97d > 14d loan — suspend the reading hold ~97d for listening
 - **We Were Forbidden — Harpman, Jacqueline, Schwartz, Ros**
   - reading: print book in Lewisville library catalog — 1 on shelf · Harpman, Jacqueline, author.
 - **club kid (2026)**
   - Angelika Dallas: "CLUB KID" playing at Angelika Dallas (2026-12-05, 2026-12-06, 2026-12-07, 2026-12-08)
   - Texas Theatre: "club kid" mentioned on Texas Theatre
+  - "club kid" available to buy (Fandango At Home)
 - **Once Upon a Time in Harlem (2026)**
   - The Modern (Magnolia at the Modern): "Once Upon a Time in Harlem" mentioned on The Modern (Magnolia at the Modern)
 - **paper tiger (2026)**
@@ -48,7 +49,7 @@
   - "The History of Concrete" available to rent (Amazon Video, Apple TV Store, Google Play Movies, YouTube, Fandango At Home)
   - "The History of Concrete" available to buy (Amazon Video, Apple TV Store, Google Play Movies, YouTube, Fandango At Home)
 - **Rose of Nevada (2026)**
-  - "Rose of Nevada" available to rent (Amazon Video, Apple TV Store, Google Play Movies, YouTube, Fandango At Home, Plex)
+  - "Rose of Nevada" available to rent (Amazon Video, Apple TV Store, JustWatch TV Store, Google Play Movies, YouTube, Fandango At Home, Plex)
   - "Rose of Nevada" available to buy (Amazon Video, Apple TV Store, Google Play Movies, YouTube, Fandango At Home)
 - **You Can See Everything (2026)**
   - "You Can See Everything" available to rent (Amazon Video, Apple TV Store, Fandango At Home, Plex)
@@ -84,13 +85,13 @@
 - ✅ `inwood`: 2 observation(s)
 - ✅ `advance-screenings`: 1 observation(s)
 - ✅ `cinemark`: 0 observation(s)
-- ❌ `amc` (failing 86d, 177 runs): RuntimeError: AMC Stonebriar 24: HTTP 403; AMC Grapevine Mills 30: HTTP 403; AMC Northpark 15: HTTP 403
-- ✅ `tmdb-streaming`: 19 observation(s)
+- ❌ `amc` (failing 86d, 178 runs): RuntimeError: AMC Stonebriar 24: HTTP 403; AMC Grapevine Mills 30: HTTP 403; AMC Northpark 15: HTTP 403
+- ✅ `tmdb-streaming`: 20 observation(s)
 
 ## Still looking (4)
 On the watchlist, not matched at any source yet. This is the normal resting place for a new or forthcoming title: it waits here until a library buys a copy or a theater books a date.
-- Attention-Seeking Behavior: A Novel — Varfis-van Warmelo, Aea — waiting 138d · nothing this whole time, so check the spelling
-- Peck and Peck — Garmus — waiting 116d · nothing this whole time, so check the spelling
-- Artificial (2026) — waiting 85d
-- Tender Loving Care (2026) — waiting 85d
+- Attention-Seeking Behavior: A Novel — Varfis-van Warmelo, Aea — waiting 139d · nothing this whole time, so check the spelling
+- Peck and Peck — Garmus — waiting 117d · nothing this whole time, so check the spelling
+- Artificial (2026) — waiting 86d
+- Tender Loving Care (2026) — waiting 86d
 
