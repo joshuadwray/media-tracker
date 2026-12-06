@@ -1,4 +1,4 @@
-# Media tracker report — 2026-12-06 03:47 UTC
+# Media tracker report — 2026-12-06 21:11 UTC
 
 ## New sightings (0)
 - nothing new this run
@@ -7,19 +7,19 @@
 - **Partita — Kingsolver**
   - reading: large print book in Lewisville library catalog — 1 on shelf · Kingsolver, Barbara, author.
     - also: print book in denton library catalog — all 7 out, 19 holds
+    - also: ebook in Libby catalog (Fort Worth) — 0/22 available, 162 holds (~3 mo)
     - also: ebook in cloudLibrary catalog (Lewisville) — 0/1 available, 4 holds (~4 mo)
-    - also: ebook in Libby catalog (Fort Worth) — 0/22 available, 163 holds (~4 mo)
     - also: ebook in cloudLibrary catalog (Denton) — 0/4 available, 23 holds (~4 mo)
     - also: print book in Lewisville library catalog — all 3 out, 26 holds · Lucky Day copy, currently out
-    - also: ebook in Libby catalog (Houston) — 0/15 available, 456 holds (~1.2 yr)
-  - listening: audiobook in Libby catalog (Fort Worth) — 0/21 available, 144 holds (~3 mo) · Barbara Kingsolver
+    - also: ebook in Libby catalog (Houston) — 0/15 available, 459 holds (~1.2 yr)
+  - listening: audiobook in Libby catalog (Fort Worth) — 0/21 available, 140 holds (~3 mo) · Barbara Kingsolver
     - also: audiobook in cloudLibrary catalog (Lewisville) — 0/1 available, 7 holds (~6 mo)
-    - also: audiobook in Libby catalog (Houston) — 0/15 available, 446 holds (~1.1 yr)
-  - sync: gap 97d > 14d loan — suspend the reading hold ~97d for listening
+    - also: audiobook in Libby catalog (Houston) — 0/15 available, 441 holds (~1.1 yr)
+  - sync: gap 94d > 14d loan — suspend the reading hold ~94d for listening
 - **We Were Forbidden — Harpman, Jacqueline, Schwartz, Ros**
   - reading: print book in Lewisville library catalog — 1 on shelf · Harpman, Jacqueline, author.
 - **club kid (2026)**
-  - Angelika Dallas: "CLUB KID" playing at Angelika Dallas (2026-12-05, 2026-12-06, 2026-12-07, 2026-12-08)
+  - Angelika Dallas: "CLUB KID" playing at Angelika Dallas (2026-12-06, 2026-12-07, 2026-12-08, 2026-12-09)
   - Texas Theatre: "club kid" mentioned on Texas Theatre
   - "club kid" available to buy (Fandango At Home)
 - **Once Upon a Time in Harlem (2026)**
@@ -28,7 +28,7 @@
   - Angelika Dallas: "PAPER TIGER" playing at Angelika Dallas (2026-12-06, 2026-12-07, 2026-12-08, 2026-12-09)
   - The Modern (Magnolia at the Modern): "paper tiger" mentioned on The Modern (Magnolia at the Modern)
 - **Behemoth! (2026)**
-  - Angelika Dallas: "BEHEMOTH!" playing at Angelika Dallas (2026-12-05, 2026-12-06, 2026-12-07, 2026-12-08)
+  - Angelika Dallas: "BEHEMOTH!" playing at Angelika Dallas (2026-12-06, 2026-12-07, 2026-12-08, 2026-12-09)
 - **The Debut (2026)**
   - Angelika Dallas: "THE DEBUT" playing at Angelika Dallas (2026-12-24, 2026-12-25, 2026-12-26, 2026-12-27)
 - **Elsinore (2026)**
@@ -85,13 +85,13 @@
 - ✅ `inwood`: 2 observation(s)
 - ✅ `advance-screenings`: 1 observation(s)
 - ✅ `cinemark`: 0 observation(s)
-- ❌ `amc` (failing 87d, 179 runs): RuntimeError: AMC Stonebriar 24: HTTP 403; AMC Grapevine Mills 30: HTTP 403; AMC Northpark 15: HTTP 403
+- ❌ `amc` (failing 87d, 180 runs): RuntimeError: AMC Stonebriar 24: HTTP 403; AMC Grapevine Mills 30: HTTP 403; AMC Northpark 15: HTTP 403
 - ✅ `tmdb-streaming`: 20 observation(s)
 
 ## Still looking (4)
 On the watchlist, not matched at any source yet. This is the normal resting place for a new or forthcoming title: it waits here until a library buys a copy or a theater books a date.
-- Attention-Seeking Behavior: A Novel — Varfis-van Warmelo, Aea — waiting 139d · nothing this whole time, so check the spelling
-- Peck and Peck — Garmus — waiting 117d · nothing this whole time, so check the spelling
-- Artificial (2026) — waiting 86d
-- Tender Loving Care (2026) — waiting 86d
+- Attention-Seeking Behavior: A Novel — Varfis-van Warmelo, Aea — waiting 140d · nothing this whole time, so check the spelling
+- Peck and Peck — Garmus — waiting 118d · nothing this whole time, so check the spelling
+- Artificial (2026) — waiting 87d
+- Tender Loving Care (2026) — waiting 87d
 
