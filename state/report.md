@@ -1,21 +1,21 @@
-# Media tracker report — 2026-12-11 06:31 UTC
+# Media tracker report — 2026-12-12 06:28 UTC
 
-## New sightings (1)
-- **Ink (2026)**: "Ink" playing at Landmark Inwood Theatre, Dallas (since 2026-12-11) — [link](https://www.landmarktheatres.com/our-locations/)
+## New sightings (0)
+- nothing new this run
 
 ## All current sightings (43)
 - **Partita — Kingsolver**
-  - reading: large print book in Lewisville library catalog — 1 on shelf · Kingsolver, Barbara, author.
+  - reading: print book in Lewisville library catalog — 1 on shelf · a copy on the Lucky Day shelf, no hold needed · Kingsolver, Barbara, author.
+    - also: large print book in Lewisville library catalog — 1 on shelf
     - also: print book in denton library catalog — all 7 out, 19 holds
-    - also: ebook in Libby catalog (Fort Worth) — 0/22 available, 162 holds (~3 mo)
+    - also: ebook in cloudLibrary catalog (Denton) — 0/5 available, 22 holds (~3 mo)
     - also: ebook in cloudLibrary catalog (Lewisville) — 0/1 available, 4 holds (~4 mo)
-    - also: ebook in cloudLibrary catalog (Denton) — 0/4 available, 24 holds (~4 mo)
-    - also: print book in Lewisville library catalog — all 3 out, 26 holds · Lucky Day copy, currently out
-    - also: ebook in Libby catalog (Houston) — 0/17 available, 452 holds (~1 yr)
-  - listening: audiobook in Libby catalog (Fort Worth) — 0/21 available, 141 holds (~3 mo) · Barbara Kingsolver
+    - also: ebook in Libby catalog (Fort Worth) — 0/22 available, 168 holds (~4 mo)
+    - also: ebook in Libby catalog (Houston) — 0/17 available, 451 holds (~1 yr)
+  - listening: audiobook in Libby catalog (Fort Worth) — 0/21 available, 143 holds (~3 mo) · Barbara Kingsolver
     - also: audiobook in cloudLibrary catalog (Lewisville) — 0/1 available, 6 holds (~5 mo)
-    - also: audiobook in Libby catalog (Houston) — 0/15 available, 439 holds (~1.1 yr)
-  - sync: gap 95d > 14d loan — suspend the reading hold ~95d for listening
+    - also: audiobook in Libby catalog (Houston) — 0/15 available, 436 holds (~1.1 yr)
+  - sync: gap 96d > 14d loan — suspend the reading hold ~96d for listening
 - **We Were Forbidden — Harpman, Jacqueline, Schwartz, Ros**
   - reading: print book in Lewisville library catalog — 1 on shelf · Harpman, Jacqueline, author.
 - **Once Upon a Time in Harlem (2026)**
@@ -24,25 +24,25 @@
   - The Modern (Magnolia at the Modern): "paper tiger" mentioned on The Modern (Magnolia at the Modern)
   - "paper tiger" digital release: 2026-12-15
 - **Behemoth! (2026)**
-  - Angelika Dallas: "BEHEMOTH!" playing at Angelika Dallas (2026-12-11, 2026-12-12, 2026-12-13, 2026-12-14)
+  - Angelika Dallas: "BEHEMOTH!" playing at Angelika Dallas (2026-12-12, 2026-12-13, 2026-12-14, 2026-12-15)
 - **The Debut (2026)**
   - Angelika Dallas: "THE DEBUT" playing at Angelika Dallas (2026-12-24, 2026-12-25, 2026-12-26, 2026-12-27)
 - **The Further Mis-Adventures of Cliff Booth (2026)**
-  - Angelika Dallas: "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH" playing at Angelika Dallas (2026-12-11, 2026-12-12, 2026-12-13, 2026-12-14)
+  - Angelika Dallas: "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH" playing at Angelika Dallas (2026-12-12, 2026-12-13, 2026-12-14, 2026-12-15)
   - "The Further Mis-Adventures of Cliff Booth" digital release: 2026-12-23
 - **Elsinore (2026)**
-  - Angelika Dallas: "ELSINORE" playing at Angelika Dallas (2026-12-11, 2026-12-12, 2026-12-13, 2026-12-14)
+  - Angelika Dallas: "ELSINORE" playing at Angelika Dallas (2026-12-12, 2026-12-13, 2026-12-14, 2026-12-15)
 - **Ink (2026)**
   - Landmark Inwood Theatre, Dallas: "Ink" playing at Landmark Inwood Theatre, Dallas (since 2026-12-11)
-  - Angelika Dallas: "INK" playing at Angelika Dallas (2026-12-11, 2026-12-12, 2026-12-13, 2026-12-14)
+  - Angelika Dallas: "INK" playing at Angelika Dallas (2026-12-12, 2026-12-13, 2026-12-14, 2026-12-15)
   - "Ink" digital release: 2027-01-08
 - **dune part 3 (2026)**
   - Angelika Dallas: "DUNE: PART THREE INSIDER SCREENING" playing at Angelika Dallas (2026-12-15)
     - also: "DUNE: PART THREE" playing at Angelika Dallas (2026-12-17, 2026-12-18, 2026-12-19, 2026-12-20)
 - **wild horse nine (2026)**
-  - Angelika Dallas: "WILD HORSE NINE" playing at Angelika Dallas (2026-12-11, 2026-12-12, 2026-12-13, 2026-12-14)
+  - Angelika Dallas: "WILD HORSE NINE" playing at Angelika Dallas (2026-12-12, 2026-12-13, 2026-12-14, 2026-12-15)
 - **la bola negra**
-  - Landmark Inwood Theatre, Dallas: "La Bola Negra" playing at Landmark Inwood Theatre, Dallas (since 2026-11-27)
+  - Landmark Inwood Theatre, Dallas: "La Bola Negra" playing at Landmark Inwood Theatre, Dallas (since 2026-12-04)
   - "la bola negra" now streaming on Netflix
 - **The History of Concrete (2026)**
   - "The History of Concrete" available to rent (Amazon Video, Apple TV Store, Google Play Movies, YouTube, Fandango At Home, Plex)
@@ -82,13 +82,13 @@
 - ✅ `inwood`: 2 observation(s)
 - ✅ `advance-screenings`: 0 observation(s)
 - ✅ `cinemark`: 0 observation(s)
-- ❌ `amc` (failing 92d, 185 runs): RuntimeError: AMC Stonebriar 24: HTTP 403; AMC Grapevine Mills 30: HTTP 403; AMC Northpark 15: HTTP 403
+- ❌ `amc` (failing 93d, 186 runs): RuntimeError: AMC Stonebriar 24: HTTP 403; AMC Grapevine Mills 30: HTTP 403; AMC Northpark 15: HTTP 403
 - ✅ `tmdb-streaming`: 20 observation(s)
 
 ## Still looking (4)
 On the watchlist, not matched at any source yet. This is the normal resting place for a new or forthcoming title: it waits here until a library buys a copy or a theater books a date.
-- Attention-Seeking Behavior: A Novel — Varfis-van Warmelo, Aea — waiting 144d · nothing this whole time, so check the spelling
-- Peck and Peck — Garmus — waiting 122d · nothing this whole time, so check the spelling
-- Artificial (2026) — waiting 91d · nothing this whole time, so check the spelling
-- Tender Loving Care (2026) — waiting 91d · nothing this whole time, so check the spelling
+- Attention-Seeking Behavior: A Novel — Varfis-van Warmelo, Aea — waiting 145d · nothing this whole time, so check the spelling
+- Peck and Peck — Garmus — waiting 123d · nothing this whole time, so check the spelling
+- Artificial (2026) — waiting 92d · nothing this whole time, so check the spelling
+- Tender Loving Care (2026) — waiting 92d · nothing this whole time, so check the spelling
 
