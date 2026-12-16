@@ -1,9 +1,10 @@
-# Media tracker report — 2026-12-16 06:28 UTC
+# Media tracker report — 2026-12-16 21:40 UTC
 
-## New sightings (1)
-- **The Further Mis-Adventures of Cliff Booth (2026)**: "The Further Mis-Adventures of Cliff Booth" booked at Landmark Inwood Theatre, Dallas from 2026-12-18 — [link](https://www.landmarktheatres.com/our-locations/)
+## New sightings (2)
+- **paper tiger (2026)**: "paper tiger" available to rent (Amazon Video, Apple TV Store, Plex) — [link](https://www.themoviedb.org/movie/1381273)
+- **paper tiger (2026)**: "paper tiger" available to buy (Amazon Video, Apple TV Store) — [link](https://www.themoviedb.org/movie/1381273)
 
-## All current sightings (42)
+## All current sightings (44)
 - **Partita — Kingsolver**
   - reading: large print book in Lewisville library catalog — checked out · Kingsolver, Barbara, author.
     - also: print book in denton library catalog — all 7 out, 15 holds
@@ -11,10 +12,10 @@
     - also: ebook in cloudLibrary catalog (Lewisville) — 0/1 available, 4 holds (~4 mo)
     - also: ebook in Libby catalog (Fort Worth) — 0/22 available, 165 holds (~4 mo)
     - also: print book in Lewisville library catalog — all 2 out, 26 holds · Lucky Day copy, currently out
-    - also: ebook in Libby catalog (Houston) — 0/17 available, 467 holds (~1.1 yr)
+    - also: ebook in Libby catalog (Houston) — 0/17 available, 464 holds (~1 yr)
   - listening: audiobook in Libby catalog (Fort Worth) — 0/21 available, 140 holds (~3 mo) · Barbara Kingsolver
     - also: audiobook in cloudLibrary catalog (Lewisville) — 0/1 available, 8 holds (~6 mo)
-    - also: audiobook in Libby catalog (Houston) — 0/15 available, 434 holds (~1.1 yr)
+    - also: audiobook in Libby catalog (Houston) — 0/15 available, 433 holds (~1.1 yr)
   - sync: gap 73d > 14d loan — suspend the reading hold ~73d for listening
 - **We Were Forbidden — Harpman, Jacqueline, Schwartz, Ros**
   - reading: print book in Lewisville library catalog — checked out · Harpman, Jacqueline, author.
@@ -64,8 +65,11 @@
 - **teenage sex and death at camp miasma (2026)**
   - "teenage sex and death at camp miasma" available to rent (Amazon Video, Apple TV Store, Fandango At Home)
   - "teenage sex and death at camp miasma" available to buy (Amazon Video, Apple TV Store, Fandango At Home)
+- **paper tiger (2026)**
+  - "paper tiger" available to rent (Amazon Video, Apple TV Store, Plex)
+  - "paper tiger" available to buy (Amazon Video, Apple TV Store)
 - **fjord (2026)**
-  - "fjord" available to rent (Amazon Video, Apple TV Store, Google Play Movies, YouTube, Fandango At Home)
+  - "fjord" available to rent (Amazon Video, Apple TV Store, Google Play Movies, YouTube, Fandango At Home, Plex)
   - "fjord" available to buy (Amazon Video, Apple TV Store, Google Play Movies, YouTube, Fandango At Home)
 
 ## Source status
@@ -80,12 +84,12 @@
 - ✅ `inwood`: 4 observation(s)
 - ✅ `advance-screenings`: 0 observation(s)
 - ✅ `cinemark`: 0 observation(s)
-- ❌ `amc` (failing 97d, 190 runs): RuntimeError: AMC Stonebriar 24: HTTP 403; AMC Grapevine Mills 30: HTTP 403; AMC Northpark 15: HTTP 403
-- ✅ `tmdb-streaming`: 19 observation(s)
+- ❌ `amc` (failing 97d, 191 runs): RuntimeError: AMC Stonebriar 24: HTTP 403; AMC Grapevine Mills 30: HTTP 403; AMC Northpark 15: HTTP 403
+- ✅ `tmdb-streaming`: 21 observation(s)
 
 ## Still looking (3)
 On the watchlist, not matched at any source yet. This is the normal resting place for a new or forthcoming title: it waits here until a library buys a copy or a theater books a date.
-- Attention-Seeking Behavior: A Novel — Varfis-van Warmelo, Aea — waiting 149d · nothing this whole time, so check the spelling
-- Peck and Peck — Garmus — waiting 127d · nothing this whole time, so check the spelling
-- Artificial (2026) — waiting 96d · nothing this whole time, so check the spelling
+- Attention-Seeking Behavior: A Novel — Varfis-van Warmelo, Aea — waiting 150d · nothing this whole time, so check the spelling
+- Peck and Peck — Garmus — waiting 128d · nothing this whole time, so check the spelling
+- Artificial (2026) — waiting 97d · nothing this whole time, so check the spelling
 
