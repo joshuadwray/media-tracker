@@ -1,8 +1,7 @@
-# Media tracker report — 2026-12-16 21:40 UTC
+# Media tracker report — 2026-12-17 03:09 UTC
 
-## New sightings (2)
-- **paper tiger (2026)**: "paper tiger" available to rent (Amazon Video, Apple TV Store, Plex) — [link](https://www.themoviedb.org/movie/1381273)
-- **paper tiger (2026)**: "paper tiger" available to buy (Amazon Video, Apple TV Store) — [link](https://www.themoviedb.org/movie/1381273)
+## New sightings (0)
+- nothing new this run
 
 ## All current sightings (44)
 - **Partita — Kingsolver**
@@ -12,10 +11,10 @@
     - also: ebook in cloudLibrary catalog (Lewisville) — 0/1 available, 4 holds (~4 mo)
     - also: ebook in Libby catalog (Fort Worth) — 0/22 available, 165 holds (~4 mo)
     - also: print book in Lewisville library catalog — all 2 out, 26 holds · Lucky Day copy, currently out
-    - also: ebook in Libby catalog (Houston) — 0/17 available, 464 holds (~1 yr)
+    - also: ebook in Libby catalog (Houston) — 0/17 available, 462 holds (~1 yr)
   - listening: audiobook in Libby catalog (Fort Worth) — 0/21 available, 140 holds (~3 mo) · Barbara Kingsolver
     - also: audiobook in cloudLibrary catalog (Lewisville) — 0/1 available, 8 holds (~6 mo)
-    - also: audiobook in Libby catalog (Houston) — 0/15 available, 433 holds (~1.1 yr)
+    - also: audiobook in Libby catalog (Houston) — 0/15 available, 430 holds (~1.1 yr)
   - sync: gap 73d > 14d loan — suspend the reading hold ~73d for listening
 - **We Were Forbidden — Harpman, Jacqueline, Schwartz, Ros**
   - reading: print book in Lewisville library catalog — checked out · Harpman, Jacqueline, author.
@@ -30,9 +29,9 @@
   - Angelika Dallas: "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH" playing at Angelika Dallas (2026-12-16, 2026-12-17, 2026-12-18, 2026-12-19)
   - "The Further Mis-Adventures of Cliff Booth" digital release: 2026-12-23
 - **Elsinore (2026)**
-  - Angelika Dallas: "ELSINORE" playing at Angelika Dallas (2026-12-16, 2026-12-17)
+  - Angelika Dallas: "ELSINORE" playing at Angelika Dallas (2026-12-17)
 - **Ink (2026)**
-  - Landmark Inwood Theatre, Dallas: "Ink" playing at Landmark Inwood Theatre, Dallas (since 2026-12-15)
+  - Landmark Inwood Theatre, Dallas: "Ink" playing at Landmark Inwood Theatre, Dallas (since 2026-12-16)
   - Angelika Dallas: "INK" playing at Angelika Dallas (2026-12-16, 2026-12-17)
   - "Ink" digital release: 2027-01-08
 - **dune part 3 (2026)**
@@ -84,7 +83,7 @@
 - ✅ `inwood`: 4 observation(s)
 - ✅ `advance-screenings`: 0 observation(s)
 - ✅ `cinemark`: 0 observation(s)
-- ❌ `amc` (failing 97d, 191 runs): RuntimeError: AMC Stonebriar 24: HTTP 403; AMC Grapevine Mills 30: HTTP 403; AMC Northpark 15: HTTP 403
+- ❌ `amc` (failing 98d, 192 runs): RuntimeError: AMC Stonebriar 24: HTTP 403; AMC Grapevine Mills 30: HTTP 403; AMC Northpark 15: HTTP 403
 - ✅ `tmdb-streaming`: 21 observation(s)
 
 ## Still looking (3)
