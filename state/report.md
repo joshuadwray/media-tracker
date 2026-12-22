@@ -1,4 +1,4 @@
-# Media tracker report — 2026-12-22 03:47 UTC
+# Media tracker report — 2026-12-22 19:53 UTC
 
 ## New sightings (0)
 - nothing new this run
@@ -9,19 +9,19 @@
     - also: large print book in Lewisville library catalog — checked out, 1 hold
     - also: print book in denton library catalog — all 7 out, 14 holds
     - also: ebook in cloudLibrary catalog (Lewisville) — 0/1 available, 3 holds (~3 mo)
-    - also: ebook in cloudLibrary catalog (Denton) — 0/5 available, 21 holds (~3 mo)
+    - also: ebook in cloudLibrary catalog (Denton) — 0/5 available, 20 holds (~3 mo)
     - also: ebook in Libby catalog (Fort Worth) — 0/22 available, 165 holds (~4 mo)
     - also: ebook in Libby catalog (Houston) — 0/17 available, 480 holds (~1.1 yr)
-  - listening: audiobook in Libby catalog (Fort Worth) — 0/21 available, 146 holds (~3 mo) · Barbara Kingsolver
+  - listening: audiobook in Libby catalog (Fort Worth) — 0/21 available, 147 holds (~3 mo) · Barbara Kingsolver
     - also: audiobook in cloudLibrary catalog (Lewisville) — 0/1 available, 9 holds (~7 mo)
-    - also: audiobook in Libby catalog (Houston) — 0/15 available, 431 holds (~1.1 yr)
-  - sync: gap 98d > 14d loan — suspend the reading hold ~98d for listening
+    - also: audiobook in Libby catalog (Houston) — 0/16 available, 431 holds (~1 yr)
+  - sync: gap 99d > 14d loan — suspend the reading hold ~99d for listening
 - **We Were Forbidden — Harpman, Jacqueline, Schwartz, Ros**
   - reading: print book in Lewisville library catalog — 1 on shelf · Harpman, Jacqueline, author.
 - **Tender Loving Care (2026)**
   - The Modern (Magnolia at the Modern): "Tender Loving Care" mentioned on The Modern (Magnolia at the Modern)
 - **Behemoth! (2026)**
-  - Angelika Dallas: "BEHEMOTH!" playing at Angelika Dallas (2026-12-22, 2026-12-23, 2026-12-24)
+  - Angelika Dallas: "BEHEMOTH!" playing at Angelika Dallas (2026-12-23, 2026-12-24)
 - **The Debut (2026)**
   - Angelika Dallas: "THE DEBUT" playing at Angelika Dallas (2026-12-24, 2026-12-25, 2026-12-26, 2026-12-27)
 - **The Further Mis-Adventures of Cliff Booth (2026)**
@@ -29,7 +29,7 @@
   - Angelika Dallas: "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH" playing at Angelika Dallas (2026-12-22, 2026-12-23, 2026-12-24)
   - "The Further Mis-Adventures of Cliff Booth" digital release: 2026-12-23
 - **dune part 3 (2026)**
-  - Angelika Dallas: "DUNE: PART THREE" playing at Angelika Dallas (2026-12-21, 2026-12-22, 2026-12-23, 2026-12-24)
+  - Angelika Dallas: "DUNE: PART THREE" playing at Angelika Dallas (2026-12-22, 2026-12-23, 2026-12-24, 2026-12-25)
 - **wild horse nine (2026)**
   - Angelika Dallas: "WILD HORSE NINE" playing at Angelika Dallas (2026-12-22, 2026-12-23, 2026-12-24, 2026-12-25)
 - **la bola negra**
@@ -82,12 +82,12 @@
 - ✅ `inwood`: 4 observation(s)
 - ✅ `advance-screenings`: 0 observation(s)
 - ✅ `cinemark`: 0 observation(s)
-- ❌ `amc` (failing 103d, 202 runs): RuntimeError: AMC Stonebriar 24: HTTP 403; AMC Grapevine Mills 30: HTTP 403; AMC Northpark 15: HTTP 403
+- ❌ `amc` (failing 103d, 203 runs): RuntimeError: AMC Stonebriar 24: HTTP 403; AMC Grapevine Mills 30: HTTP 403; AMC Northpark 15: HTTP 403
 - ✅ `tmdb-streaming`: 22 observation(s)
 
 ## Still looking (3)
 On the watchlist, not matched at any source yet. This is the normal resting place for a new or forthcoming title: it waits here until a library buys a copy or a theater books a date.
-- Attention-Seeking Behavior: A Novel — Varfis-van Warmelo, Aea — waiting 155d · nothing this whole time, so check the spelling
-- Peck and Peck — Garmus — waiting 133d · nothing this whole time, so check the spelling
-- Artificial (2026) — waiting 102d · nothing this whole time, so check the spelling
+- Attention-Seeking Behavior: A Novel — Varfis-van Warmelo, Aea — waiting 156d · nothing this whole time, so check the spelling
+- Peck and Peck — Garmus — waiting 134d · nothing this whole time, so check the spelling
+- Artificial (2026) — waiting 103d · nothing this whole time, so check the spelling
 
