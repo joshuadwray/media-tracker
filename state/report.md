@@ -1,20 +1,20 @@
-# Media tracker report — 2026-12-21 21:38 UTC
+# Media tracker report — 2026-12-22 03:47 UTC
 
 ## New sightings (0)
 - nothing new this run
 
-## All current sightings (44)
+## All current sightings (43)
 - **Partita — Kingsolver**
   - reading: print book in Lewisville library catalog — 2 on shelf · Lucky Day copy, currently out · Kingsolver, Barbara, author.
     - also: large print book in Lewisville library catalog — checked out, 1 hold
     - also: print book in denton library catalog — all 7 out, 14 holds
     - also: ebook in cloudLibrary catalog (Lewisville) — 0/1 available, 3 holds (~3 mo)
-    - also: ebook in cloudLibrary catalog (Denton) — 0/5 available, 20 holds (~3 mo)
-    - also: ebook in Libby catalog (Fort Worth) — 0/22 available, 166 holds (~4 mo)
-    - also: ebook in Libby catalog (Houston) — 0/17 available, 478 holds (~1.1 yr)
+    - also: ebook in cloudLibrary catalog (Denton) — 0/5 available, 21 holds (~3 mo)
+    - also: ebook in Libby catalog (Fort Worth) — 0/22 available, 165 holds (~4 mo)
+    - also: ebook in Libby catalog (Houston) — 0/17 available, 480 holds (~1.1 yr)
   - listening: audiobook in Libby catalog (Fort Worth) — 0/21 available, 146 holds (~3 mo) · Barbara Kingsolver
     - also: audiobook in cloudLibrary catalog (Lewisville) — 0/1 available, 9 holds (~7 mo)
-    - also: audiobook in Libby catalog (Houston) — 0/15 available, 430 holds (~1.1 yr)
+    - also: audiobook in Libby catalog (Houston) — 0/15 available, 431 holds (~1.1 yr)
   - sync: gap 98d > 14d loan — suspend the reading hold ~98d for listening
 - **We Were Forbidden — Harpman, Jacqueline, Schwartz, Ros**
   - reading: print book in Lewisville library catalog — 1 on shelf · Harpman, Jacqueline, author.
@@ -25,18 +25,18 @@
 - **The Debut (2026)**
   - Angelika Dallas: "THE DEBUT" playing at Angelika Dallas (2026-12-24, 2026-12-25, 2026-12-26, 2026-12-27)
 - **The Further Mis-Adventures of Cliff Booth (2026)**
-  - Landmark Inwood Theatre, Dallas: "The Further Mis-Adventures of Cliff Booth" playing at Landmark Inwood Theatre, Dallas (since 2026-12-20)
-  - Angelika Dallas: "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH" playing at Angelika Dallas (2026-12-21, 2026-12-22, 2026-12-23, 2026-12-24)
+  - Landmark Inwood Theatre, Dallas: "The Further Mis-Adventures of Cliff Booth" playing at Landmark Inwood Theatre, Dallas (since 2026-12-21)
+  - Angelika Dallas: "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH" playing at Angelika Dallas (2026-12-22, 2026-12-23, 2026-12-24)
   - "The Further Mis-Adventures of Cliff Booth" digital release: 2026-12-23
 - **dune part 3 (2026)**
   - Angelika Dallas: "DUNE: PART THREE" playing at Angelika Dallas (2026-12-21, 2026-12-22, 2026-12-23, 2026-12-24)
 - **wild horse nine (2026)**
-  - Angelika Dallas: "WILD HORSE NINE" playing at Angelika Dallas (2026-12-21, 2026-12-22, 2026-12-23, 2026-12-24)
+  - Angelika Dallas: "WILD HORSE NINE" playing at Angelika Dallas (2026-12-22, 2026-12-23, 2026-12-24, 2026-12-25)
 - **la bola negra**
   - Landmark Inwood Theatre, Dallas: "La Bola Negra" playing at Landmark Inwood Theatre, Dallas (since 2026-12-11)
   - "la bola negra" now streaming on Netflix
 - **Possible Love (2026)**
-  - Landmark Inwood Theatre, Dallas: "Possible Love" booked at Landmark Inwood Theatre, Dallas from 2026-12-22
+  - Landmark Inwood Theatre, Dallas: "Possible Love" playing at Landmark Inwood Theatre, Dallas (since 2026-12-22)
   - "Possible Love" now streaming on Netflix
 - **Ink (2026)**
   - Landmark Inwood Theatre, Dallas: "Ink" playing at Landmark Inwood Theatre, Dallas (since 2026-12-11)
@@ -66,8 +66,6 @@
 - **paper tiger (2026)**
   - "paper tiger" available to rent (Amazon Video, Apple TV Store, Fandango At Home, Plex)
   - "paper tiger" available to buy (Amazon Video, Apple TV Store, Fandango At Home)
-- **club kid (2026)**
-  - "club kid" digital release: 2026-12-22
 - **fjord (2026)**
   - "fjord" available to rent (Amazon Video, Apple TV Store, Google Play Movies, YouTube, Fandango At Home, Plex)
   - "fjord" available to buy (Amazon Video, Apple TV Store, Google Play Movies, YouTube, Fandango At Home)
@@ -84,8 +82,8 @@
 - ✅ `inwood`: 4 observation(s)
 - ✅ `advance-screenings`: 0 observation(s)
 - ✅ `cinemark`: 0 observation(s)
-- ❌ `amc` (failing 102d, 201 runs): RuntimeError: AMC Stonebriar 24: HTTP 403; AMC Grapevine Mills 30: HTTP 403; AMC Northpark 15: HTTP 403
-- ✅ `tmdb-streaming`: 23 observation(s)
+- ❌ `amc` (failing 103d, 202 runs): RuntimeError: AMC Stonebriar 24: HTTP 403; AMC Grapevine Mills 30: HTTP 403; AMC Northpark 15: HTTP 403
+- ✅ `tmdb-streaming`: 22 observation(s)
 
 ## Still looking (3)
 On the watchlist, not matched at any source yet. This is the normal resting place for a new or forthcoming title: it waits here until a library buys a copy or a theater books a date.
