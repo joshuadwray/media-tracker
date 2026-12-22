@@ -5,6 +5,20 @@
   },
   "films": [
     {
+      "title": "Spider-Man: Homecoming",
+      "year": 2017,
+      "slug": "spider-man-homecoming",
+      "watched": "2026-12-20",
+      "rating": 3.5,
+      "rewatch": true,
+      "liked": false,
+      "review": null,
+      "tmdb_id": 315635,
+      "poster_url": "https://a.ltrbxd.com/resized/film-poster/2/4/2/7/1/0/242710-spider-man-homecoming-0-600-0-900-crop.jpg?v=61e8c57229",
+      "letterboxd_uri": "https://letterboxd.com/joshwray/film/spider-man-homecoming/1/",
+      "guid": "letterboxd-watch-1643193278"
+    },
+    {
       "title": "The Dink",
       "year": 2026,
       "slug": "the-dink",
