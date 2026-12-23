@@ -5,6 +5,20 @@
   },
   "films": [
     {
+      "title": "Dune: Part Three",
+      "year": 2026,
+      "slug": "dune-part-three",
+      "watched": "2026-12-22",
+      "rating": 4.0,
+      "rewatch": false,
+      "liked": false,
+      "review": null,
+      "tmdb_id": 1170608,
+      "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/0/5/7/4/6/1/1057461-dune-part-three-0-600-0-900-crop.jpg?v=f577c5b9e7",
+      "letterboxd_uri": "https://letterboxd.com/joshwray/film/dune-part-three/",
+      "guid": "letterboxd-watch-1647929971"
+    },
+    {
       "title": "Spider-Man: Homecoming",
       "year": 2017,
       "slug": "spider-man-homecoming",
