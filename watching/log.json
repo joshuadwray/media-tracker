@@ -5,6 +5,20 @@
   },
   "films": [
     {
+      "title": "National Lampoon's Christmas Vacation",
+      "year": 1989,
+      "slug": "national-lampoons-christmas-vacation",
+      "watched": "2026-12-24",
+      "rating": 4.0,
+      "rewatch": true,
+      "liked": true,
+      "review": null,
+      "tmdb_id": 5825,
+      "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/8/6/3/8/48638-national-lampoon-s-christmas-vacation-0-600-0-900-crop.jpg?v=e91c94d094",
+      "letterboxd_uri": "https://letterboxd.com/joshwray/film/national-lampoons-christmas-vacation/1/",
+      "guid": "letterboxd-watch-1652337727"
+    },
+    {
       "title": "Dune: Part Three",
       "year": 2026,
       "slug": "dune-part-three",
