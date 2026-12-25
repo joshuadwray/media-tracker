@@ -1,22 +1,21 @@
-# Media tracker report — 2026-12-24 19:29 UTC
+# Media tracker report — 2026-12-25 02:59 UTC
 
-## New sightings (2)
-- **All of a Sudden (2026)**: "All of a Sudden" mentioned on Texas Theatre — [link](https://thetexastheatre.com/)
-- **The Further Mis-Adventures of Cliff Booth (2026)**: "The Further Mis-Adventures of Cliff Booth" now streaming on Netflix — [link](https://www.themoviedb.org/movie/1457866)
+## New sightings (0)
+- nothing new this run
 
-## All current sightings (46)
+## All current sightings (44)
 - **Partita — Kingsolver**
   - reading: print book in denton library catalog — all 7 out, 13 holds · Kingsolver, Barbara
     - also: large print book in Lewisville library catalog — checked out, 1 hold
     - also: ebook in cloudLibrary catalog (Denton) — 0/5 available, 19 holds (~3 mo)
     - also: ebook in cloudLibrary catalog (Lewisville) — 0/1 available, 3 holds (~3 mo)
-    - also: ebook in Libby catalog (Fort Worth) — 0/22 available, 163 holds (~4 mo)
+    - also: ebook in Libby catalog (Fort Worth) — 0/22 available, 162 holds (~3 mo)
     - also: print book in Lewisville library catalog — all 4 out, 23 holds · Lucky Day copy, currently out
-    - also: ebook in Libby catalog (Houston) — 0/18 available, 479 holds (~1 yr)
-  - listening: audiobook in Libby catalog (Fort Worth) — 0/21 available, 139 holds (~3 mo) · Barbara Kingsolver
+    - also: ebook in Libby catalog (Houston) — 0/18 available, 478 holds (~1 yr)
+  - listening: audiobook in Libby catalog (Fort Worth) — 0/21 available, 138 holds (~3 mo) · Barbara Kingsolver
     - also: audiobook in cloudLibrary catalog (Lewisville) — 0/1 available, 11 holds (~8 mo)
     - also: audiobook in Libby catalog (Houston) — 0/16 available, 431 holds (~1 yr)
-  - sync: gap 52d > 14d loan — suspend the reading hold ~52d for listening
+  - sync: gap 51d > 14d loan — suspend the reading hold ~51d for listening
 - **We Were Forbidden — Harpman, Jacqueline, Schwartz, Ros**
   - reading: print book in Lewisville library catalog — 1 on shelf · Harpman, Jacqueline, author.
 - **All of a Sudden (2026)**
@@ -26,13 +25,9 @@
 - **Artificial (2026)**
   - Angelika Dallas: "ARTIFICIAL" playing at Angelika Dallas (2027-01-07, 2027-01-08, 2027-01-09, 2027-01-10)
 - **The Debut (2026)**
-  - Angelika Dallas: "THE DEBUT" playing at Angelika Dallas (2026-12-24, 2026-12-25, 2026-12-26, 2026-12-27)
-- **The Further Mis-Adventures of Cliff Booth (2026)**
-  - Landmark Inwood Theatre, Dallas: "The Further Mis-Adventures of Cliff Booth" playing at Landmark Inwood Theatre, Dallas (since 2026-12-23)
-  - Angelika Dallas: "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH" playing at Angelika Dallas (2026-12-24)
-  - "The Further Mis-Adventures of Cliff Booth" now streaming on Netflix
+  - Angelika Dallas: "THE DEBUT" playing at Angelika Dallas (2026-12-25, 2026-12-26, 2026-12-27, 2026-12-28)
 - **dune part 3 (2026)**
-  - Angelika Dallas: "DUNE: PART THREE" playing at Angelika Dallas (2026-12-24, 2026-12-25, 2026-12-26, 2026-12-27)
+  - Angelika Dallas: "DUNE: PART THREE" playing at Angelika Dallas (2026-12-25, 2026-12-26, 2026-12-27, 2026-12-28)
 - **wild horse nine (2026)**
   - Angelika Dallas: "WILD HORSE NINE" playing at Angelika Dallas (2026-12-25, 2026-12-26, 2026-12-27, 2026-12-28)
 - **la bola negra**
@@ -41,6 +36,9 @@
 - **Possible Love (2026)**
   - Landmark Inwood Theatre, Dallas: "Possible Love" playing at Landmark Inwood Theatre, Dallas (since 2026-12-23)
   - "Possible Love" now streaming on Netflix
+- **The Further Mis-Adventures of Cliff Booth (2026)**
+  - Landmark Inwood Theatre, Dallas: "The Further Mis-Adventures of Cliff Booth" playing at Landmark Inwood Theatre, Dallas (since 2026-12-23)
+  - "The Further Mis-Adventures of Cliff Booth" now streaming on Netflix
 - **Ink (2026)**
   - Landmark Inwood Theatre, Dallas: "Ink" playing at Landmark Inwood Theatre, Dallas (since 2026-12-11)
   - "Ink" digital release: 2027-01-08
@@ -58,8 +56,6 @@
   - "Oasis: Don't Look Back in Anger" now streaming on Hulu
 - **Digger (2026)**
   - "Digger" digital release: 2026-12-29
-- **Fatherland (2026)**
-  - "Fatherland" digital release: 2026-12-25
 - **Whalefall (2026)**
   - "Whalefall" available to rent (Amazon Video, Apple TV Store, Fandango At Home)
   - "Whalefall" available to buy (Amazon Video, Apple TV Store, Fandango At Home)
@@ -84,15 +80,15 @@
 - ✅ `libby-fortworth`: 2 observation(s)
 - ✅ `libby-houston`: 2 observation(s)
 - ✅ `texas-theatre`: 2 observation(s)
-- ✅ `angelika`: 5 observation(s)
+- ✅ `angelika`: 4 observation(s)
 - ✅ `inwood`: 4 observation(s)
 - ✅ `advance-screenings`: 0 observation(s)
 - ✅ `cinemark`: 0 observation(s)
-- ❌ `amc` (failing 105d, 207 runs): RuntimeError: AMC Stonebriar 24: HTTP 403; AMC Grapevine Mills 30: HTTP 403; AMC Northpark 15: HTTP 403
-- ✅ `tmdb-streaming`: 24 observation(s)
+- ❌ `amc` (failing 106d, 208 runs): RuntimeError: AMC Stonebriar 24: HTTP 403; AMC Grapevine Mills 30: HTTP 403; AMC Northpark 15: HTTP 403
+- ✅ `tmdb-streaming`: 23 observation(s)
 
 ## Still looking (2)
 On the watchlist, not matched at any source yet. This is the normal resting place for a new or forthcoming title: it waits here until a library buys a copy or a theater books a date.
 - Attention-Seeking Behavior: A Novel — Varfis-van Warmelo, Aea — waiting 158d · nothing this whole time, so check the spelling
-- Peck and Peck — Garmus — waiting 135d · nothing this whole time, so check the spelling
+- Peck and Peck — Garmus — waiting 136d · nothing this whole time, so check the spelling
 
