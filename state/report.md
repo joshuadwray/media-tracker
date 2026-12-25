@@ -1,4 +1,4 @@
-# Media tracker report — 2026-12-25 02:59 UTC
+# Media tracker report — 2026-12-25 19:16 UTC
 
 ## New sightings (0)
 - nothing new this run
@@ -7,15 +7,15 @@
 - **Partita — Kingsolver**
   - reading: print book in denton library catalog — all 7 out, 13 holds · Kingsolver, Barbara
     - also: large print book in Lewisville library catalog — checked out, 1 hold
-    - also: ebook in cloudLibrary catalog (Denton) — 0/5 available, 19 holds (~3 mo)
+    - also: ebook in cloudLibrary catalog (Denton) — 0/5 available, 18 holds (~3 mo)
     - also: ebook in cloudLibrary catalog (Lewisville) — 0/1 available, 3 holds (~3 mo)
-    - also: ebook in Libby catalog (Fort Worth) — 0/22 available, 162 holds (~3 mo)
+    - also: ebook in Libby catalog (Fort Worth) — 0/22 available, 161 holds (~3 mo)
     - also: print book in Lewisville library catalog — all 4 out, 23 holds · Lucky Day copy, currently out
-    - also: ebook in Libby catalog (Houston) — 0/18 available, 478 holds (~1 yr)
-  - listening: audiobook in Libby catalog (Fort Worth) — 0/21 available, 138 holds (~3 mo) · Barbara Kingsolver
+    - also: ebook in Libby catalog (Houston) — 0/18 available, 477 holds (~1 yr)
+  - listening: audiobook in Libby catalog (Fort Worth) — 0/21 available, 135 holds (~3 mo) · Barbara Kingsolver
     - also: audiobook in cloudLibrary catalog (Lewisville) — 0/1 available, 11 holds (~8 mo)
-    - also: audiobook in Libby catalog (Houston) — 0/16 available, 431 holds (~1 yr)
-  - sync: gap 51d > 14d loan — suspend the reading hold ~51d for listening
+    - also: audiobook in Libby catalog (Houston) — 0/16 available, 438 holds (~1.1 yr)
+  - sync: gap 49d > 14d loan — suspend the reading hold ~49d for listening
 - **We Were Forbidden — Harpman, Jacqueline, Schwartz, Ros**
   - reading: print book in Lewisville library catalog — 1 on shelf · Harpman, Jacqueline, author.
 - **All of a Sudden (2026)**
@@ -31,16 +31,16 @@
 - **wild horse nine (2026)**
   - Angelika Dallas: "WILD HORSE NINE" playing at Angelika Dallas (2026-12-25, 2026-12-26, 2026-12-27, 2026-12-28)
 - **la bola negra**
-  - Landmark Inwood Theatre, Dallas: "La Bola Negra" playing at Landmark Inwood Theatre, Dallas (since 2026-12-11)
+  - Landmark Inwood Theatre, Dallas: "La Bola Negra" playing at Landmark Inwood Theatre, Dallas (since 2026-12-18)
   - "la bola negra" now streaming on Netflix
 - **Possible Love (2026)**
-  - Landmark Inwood Theatre, Dallas: "Possible Love" playing at Landmark Inwood Theatre, Dallas (since 2026-12-23)
+  - Landmark Inwood Theatre, Dallas: "Possible Love" playing at Landmark Inwood Theatre, Dallas (since 2026-12-19)
   - "Possible Love" now streaming on Netflix
 - **The Further Mis-Adventures of Cliff Booth (2026)**
-  - Landmark Inwood Theatre, Dallas: "The Further Mis-Adventures of Cliff Booth" playing at Landmark Inwood Theatre, Dallas (since 2026-12-23)
+  - Landmark Inwood Theatre, Dallas: "The Further Mis-Adventures of Cliff Booth" playing at Landmark Inwood Theatre, Dallas (since 2026-12-18)
   - "The Further Mis-Adventures of Cliff Booth" now streaming on Netflix
 - **Ink (2026)**
-  - Landmark Inwood Theatre, Dallas: "Ink" playing at Landmark Inwood Theatre, Dallas (since 2026-12-11)
+  - Landmark Inwood Theatre, Dallas: "Ink" playing at Landmark Inwood Theatre, Dallas (since 2026-12-18)
   - "Ink" digital release: 2027-01-08
 - **The History of Concrete (2026)**
   - "The History of Concrete" available to rent (Amazon Video, Apple TV Store, Google Play Movies, YouTube, Fandango At Home, Plex)
@@ -84,11 +84,11 @@
 - ✅ `inwood`: 4 observation(s)
 - ✅ `advance-screenings`: 0 observation(s)
 - ✅ `cinemark`: 0 observation(s)
-- ❌ `amc` (failing 106d, 208 runs): RuntimeError: AMC Stonebriar 24: HTTP 403; AMC Grapevine Mills 30: HTTP 403; AMC Northpark 15: HTTP 403
+- ❌ `amc` (failing 106d, 209 runs): RuntimeError: AMC Stonebriar 24: HTTP 403; AMC Grapevine Mills 30: HTTP 403; AMC Northpark 15: HTTP 403
 - ✅ `tmdb-streaming`: 23 observation(s)
 
 ## Still looking (2)
 On the watchlist, not matched at any source yet. This is the normal resting place for a new or forthcoming title: it waits here until a library buys a copy or a theater books a date.
-- Attention-Seeking Behavior: A Novel — Varfis-van Warmelo, Aea — waiting 158d · nothing this whole time, so check the spelling
+- Attention-Seeking Behavior: A Novel — Varfis-van Warmelo, Aea — waiting 159d · nothing this whole time, so check the spelling
 - Peck and Peck — Garmus — waiting 136d · nothing this whole time, so check the spelling
 
