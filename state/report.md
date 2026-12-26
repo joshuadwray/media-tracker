@@ -1,4 +1,4 @@
-# Media tracker report — 2026-12-25 19:16 UTC
+# Media tracker report — 2026-12-26 02:52 UTC
 
 ## New sightings (0)
 - nothing new this run
@@ -7,15 +7,15 @@
 - **Partita — Kingsolver**
   - reading: print book in denton library catalog — all 7 out, 13 holds · Kingsolver, Barbara
     - also: large print book in Lewisville library catalog — checked out, 1 hold
-    - also: ebook in cloudLibrary catalog (Denton) — 0/5 available, 18 holds (~3 mo)
+    - also: ebook in cloudLibrary catalog (Denton) — 0/5 available, 16 holds (~2 mo)
     - also: ebook in cloudLibrary catalog (Lewisville) — 0/1 available, 3 holds (~3 mo)
-    - also: ebook in Libby catalog (Fort Worth) — 0/22 available, 161 holds (~3 mo)
+    - also: ebook in Libby catalog (Fort Worth) — 0/22 available, 160 holds (~3 mo)
     - also: print book in Lewisville library catalog — all 4 out, 23 holds · Lucky Day copy, currently out
     - also: ebook in Libby catalog (Houston) — 0/18 available, 477 holds (~1 yr)
-  - listening: audiobook in Libby catalog (Fort Worth) — 0/21 available, 135 holds (~3 mo) · Barbara Kingsolver
+  - listening: audiobook in Libby catalog (Fort Worth) — 0/21 available, 134 holds (~3 mo) · Barbara Kingsolver
     - also: audiobook in cloudLibrary catalog (Lewisville) — 0/1 available, 11 holds (~8 mo)
     - also: audiobook in Libby catalog (Houston) — 0/16 available, 438 holds (~1.1 yr)
-  - sync: gap 49d > 14d loan — suspend the reading hold ~49d for listening
+  - sync: gap 48d > 14d loan — suspend the reading hold ~48d for listening
 - **We Were Forbidden — Harpman, Jacqueline, Schwartz, Ros**
   - reading: print book in Lewisville library catalog — 1 on shelf · Harpman, Jacqueline, author.
 - **All of a Sudden (2026)**
@@ -29,7 +29,7 @@
 - **dune part 3 (2026)**
   - Angelika Dallas: "DUNE: PART THREE" playing at Angelika Dallas (2026-12-25, 2026-12-26, 2026-12-27, 2026-12-28)
 - **wild horse nine (2026)**
-  - Angelika Dallas: "WILD HORSE NINE" playing at Angelika Dallas (2026-12-25, 2026-12-26, 2026-12-27, 2026-12-28)
+  - Angelika Dallas: "WILD HORSE NINE" playing at Angelika Dallas (2026-12-26, 2026-12-27, 2026-12-28, 2026-12-29)
 - **la bola negra**
   - Landmark Inwood Theatre, Dallas: "La Bola Negra" playing at Landmark Inwood Theatre, Dallas (since 2026-12-18)
   - "la bola negra" now streaming on Netflix
@@ -84,11 +84,11 @@
 - ✅ `inwood`: 4 observation(s)
 - ✅ `advance-screenings`: 0 observation(s)
 - ✅ `cinemark`: 0 observation(s)
-- ❌ `amc` (failing 106d, 209 runs): RuntimeError: AMC Stonebriar 24: HTTP 403; AMC Grapevine Mills 30: HTTP 403; AMC Northpark 15: HTTP 403
+- ❌ `amc` (failing 107d, 210 runs): RuntimeError: AMC Stonebriar 24: HTTP 403; AMC Grapevine Mills 30: HTTP 403; AMC Northpark 15: HTTP 403
 - ✅ `tmdb-streaming`: 23 observation(s)
 
 ## Still looking (2)
 On the watchlist, not matched at any source yet. This is the normal resting place for a new or forthcoming title: it waits here until a library buys a copy or a theater books a date.
 - Attention-Seeking Behavior: A Novel — Varfis-van Warmelo, Aea — waiting 159d · nothing this whole time, so check the spelling
-- Peck and Peck — Garmus — waiting 136d · nothing this whole time, so check the spelling
+- Peck and Peck — Garmus — waiting 137d · nothing this whole time, so check the spelling
 
