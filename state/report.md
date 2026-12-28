@@ -1,21 +1,21 @@
-# Media tracker report — 2026-12-27 18:26 UTC
+# Media tracker report — 2026-12-28 02:46 UTC
 
 ## New sightings (0)
 - nothing new this run
 
 ## All current sightings (46)
 - **Partita — Kingsolver**
-  - reading: ebook in cloudLibrary catalog (Lewisville) — 0/1 available, 1 hold (~6 wk) · Kingsolver, Barbara
-    - also: print book in denton library catalog — all 7 out, 13 holds
+  - reading: print book in denton library catalog — all 7 out, 12 holds · Kingsolver, Barbara
     - also: large print book in Lewisville library catalog — checked out, 1 hold
+    - also: ebook in cloudLibrary catalog (Lewisville) — 0/1 available, 2 holds (~2 mo)
     - also: ebook in cloudLibrary catalog (Denton) — 0/5 available, 18 holds (~3 mo)
     - also: print book in Lewisville library catalog — all 5 out, 22 holds · Lucky Day copy, currently out
-    - also: ebook in Libby catalog (Fort Worth) — 0/22 available, 159 holds (~3 mo)
+    - also: ebook in Libby catalog (Fort Worth) — 0/22 available, 163 holds (~4 mo)
     - also: ebook in Libby catalog (Houston) — 0/18 available, 479 holds (~1 yr)
-  - listening: audiobook in Libby catalog (Fort Worth) — 0/21 available, 130 holds (~3 mo) · Barbara Kingsolver
-    - also: audiobook in cloudLibrary catalog (Lewisville) — 0/1 available, 11 holds (~8 mo)
-    - also: audiobook in Libby catalog (Houston) — 0/16 available, 434 holds (~1 yr)
-  - sync: gap 46d > 14d loan — suspend the reading hold ~46d for listening
+  - listening: audiobook in Libby catalog (Fort Worth) — 0/21 available, 133 holds (~3 mo) · Barbara Kingsolver
+    - also: audiobook in cloudLibrary catalog (Lewisville) — 0/1 available, 12 holds (~9 mo)
+    - also: audiobook in Libby catalog (Houston) — 0/16 available, 436 holds (~1 yr)
+  - sync: gap 51d > 14d loan — suspend the reading hold ~51d for listening
 - **We Were Forbidden — Harpman, Jacqueline, Schwartz, Ros**
   - reading: print book in Lewisville library catalog — 1 on shelf · Harpman, Jacqueline, author.
 - **All of a Sudden (2026)**
@@ -28,9 +28,9 @@
 - **The Debut (2026)**
   - Angelika Dallas: "THE DEBUT" playing at Angelika Dallas (2026-12-27, 2026-12-28, 2026-12-29, 2026-12-30)
 - **dune part 3 (2026)**
-  - Angelika Dallas: "DUNE: PART THREE" playing at Angelika Dallas (2026-12-27, 2026-12-28, 2026-12-29, 2026-12-30)
+  - Angelika Dallas: "DUNE: PART THREE" playing at Angelika Dallas (2026-12-28, 2026-12-29, 2026-12-30, 2026-12-31)
 - **wild horse nine (2026)**
-  - Angelika Dallas: "WILD HORSE NINE" playing at Angelika Dallas (2026-12-27, 2026-12-28, 2026-12-29, 2026-12-30)
+  - Angelika Dallas: "WILD HORSE NINE" playing at Angelika Dallas (2026-12-28, 2026-12-29, 2026-12-30, 2026-12-31)
 - **la bola negra**
   - Landmark Inwood Theatre, Dallas: "La Bola Negra" playing at Landmark Inwood Theatre, Dallas (since 2026-12-18)
   - "la bola negra" now streaming on Netflix
@@ -87,11 +87,11 @@
 - ✅ `inwood`: 3 observation(s)
 - ✅ `advance-screenings`: 0 observation(s)
 - ✅ `cinemark`: 0 observation(s)
-- ❌ `amc` (failing 108d, 213 runs): RuntimeError: AMC Stonebriar 24: HTTP 403; AMC Grapevine Mills 30: HTTP 403; AMC Northpark 15: HTTP 403
+- ❌ `amc` (failing 109d, 214 runs): RuntimeError: AMC Stonebriar 24: HTTP 403; AMC Grapevine Mills 30: HTTP 403; AMC Northpark 15: HTTP 403
 - ✅ `tmdb-streaming`: 26 observation(s)
 
 ## Still looking (2)
 On the watchlist, not matched at any source yet. This is the normal resting place for a new or forthcoming title: it waits here until a library buys a copy or a theater books a date.
 - Attention-Seeking Behavior: A Novel — Varfis-van Warmelo, Aea — waiting 161d · nothing this whole time, so check the spelling
-- Peck and Peck — Garmus — waiting 138d · nothing this whole time, so check the spelling
+- Peck and Peck — Garmus — waiting 139d · nothing this whole time, so check the spelling
 
