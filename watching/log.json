@@ -5,6 +5,20 @@
   },
   "films": [
     {
+      "title": "The Debut",
+      "year": 2026,
+      "slug": "the-debut-2026",
+      "watched": "2026-12-27",
+      "rating": 4.0,
+      "rewatch": false,
+      "liked": false,
+      "review": null,
+      "tmdb_id": 1391239,
+      "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/2/7/5/4/9/7/1275497-the-debut-2026-0-600-0-900-crop.jpg?v=76be53a57f",
+      "letterboxd_uri": "https://letterboxd.com/joshwray/film/the-debut-2026/",
+      "guid": "letterboxd-watch-1660733250"
+    },
+    {
       "title": "National Lampoon's Christmas Vacation",
       "year": 1989,
       "slug": "national-lampoons-christmas-vacation",
