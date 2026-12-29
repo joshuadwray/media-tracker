@@ -1,21 +1,22 @@
-# Media tracker report — 2026-12-28 23:18 UTC
+# Media tracker report — 2026-12-29 20:43 UTC
 
 ## New sightings (1)
-- **Tender Loving Care (2026)**: "TENDER LOVING CARE" playing at Angelika Dallas (2027-01-07) — [link](https://angelikafilmcenter.com/dallas/now-playing)
+- **Partita — Kingsolver**: audiobook in cloudLibrary catalog (Denton) — 0/1 available (~3 wk) — [link](https://ebook.yourcloudlibrary.com/library/Denton/search?query=Partita)
 
 ## All current sightings (46)
 - **Partita — Kingsolver**
   - reading: print book in Lewisville library catalog — 1 on shelf · a copy on the Lucky Day shelf, no hold needed · Kingsolver, Barbara, author.
     - also: print book in denton library catalog — all 7 out, 12 holds
     - also: large print book in Lewisville library catalog — checked out, 1 hold
-    - also: ebook in cloudLibrary catalog (Denton) — 0/5 available, 18 holds (~3 mo)
+    - also: ebook in cloudLibrary catalog (Denton) — 0/5 available, 16 holds (~2 mo)
     - also: ebook in cloudLibrary catalog (Lewisville) — 0/1 available, 3 holds (~3 mo)
-    - also: ebook in Libby catalog (Fort Worth) — 0/22 available, 165 holds (~4 mo)
-    - also: ebook in Libby catalog (Houston) — 0/18 available, 483 holds (~1 yr)
-  - listening: audiobook in Libby catalog (Fort Worth) — 0/21 available, 130 holds (~3 mo) · Barbara Kingsolver
+    - also: ebook in Libby catalog (Fort Worth) — 0/22 available, 166 holds (~4 mo)
+    - also: ebook in Libby catalog (Houston) — 0/18 available, 480 holds (~1 yr)
+  - listening: audiobook in cloudLibrary catalog (Denton) — 0/1 available (~3 wk) · Kingsolver, Barbara, Tusing, Megan
+    - also: audiobook in Libby catalog (Fort Worth) — 0/21 available, 132 holds (~3 mo)
     - also: audiobook in cloudLibrary catalog (Lewisville) — 0/1 available, 11 holds (~8 mo)
-    - also: audiobook in Libby catalog (Houston) — 0/16 available, 438 holds (~1.1 yr)
-  - sync: gap 88d > 14d loan — suspend the reading hold ~88d for listening
+    - also: audiobook in Libby catalog (Houston) — 0/16 available, 444 holds (~1.1 yr)
+  - sync: gap 21d > 21d loan — suspend the reading hold ~21d for listening
 - **We Were Forbidden — Harpman, Jacqueline, Schwartz, Ros**
   - reading: print book in Lewisville library catalog — 1 on shelf · Harpman, Jacqueline, author.
 - **All of a Sudden (2026)**
@@ -26,9 +27,9 @@
 - **Artificial (2026)**
   - Angelika Dallas: "ARTIFICIAL" playing at Angelika Dallas (2027-01-07, 2027-01-08, 2027-01-09, 2027-01-10)
 - **The Debut (2026)**
-  - Angelika Dallas: "THE DEBUT" playing at Angelika Dallas (2026-12-28, 2026-12-29, 2026-12-30, 2026-12-31)
+  - Angelika Dallas: "THE DEBUT" playing at Angelika Dallas (2026-12-29, 2026-12-30, 2026-12-31, 2027-01-01)
 - **dune part 3 (2026)**
-  - Angelika Dallas: "DUNE: PART THREE" playing at Angelika Dallas (2026-12-28, 2026-12-29, 2026-12-30, 2026-12-31)
+  - Angelika Dallas: "DUNE: PART THREE" playing at Angelika Dallas (2026-12-29, 2026-12-30, 2026-12-31, 2027-01-01)
 - **wild horse nine (2026)**
   - Angelika Dallas: "WILD HORSE NINE" playing at Angelika Dallas (2026-12-29, 2026-12-30, 2026-12-31, 2027-01-01)
 - **la bola negra**
@@ -52,8 +53,6 @@
 - **Oasis: Don't Look Back in Anger (2026)**
   - "Oasis: Don't Look Back in Anger" now streaming on Disney Plus
   - "Oasis: Don't Look Back in Anger" now streaming on Hulu
-- **Digger (2026)**
-  - "Digger" digital release: 2026-12-29
 - **Fatherland (2026)**
   - "Fatherland" available to rent (Amazon Video, Apple TV Store, Fandango At Home)
   - "Fatherland" available to buy (Amazon Video, Apple TV Store, Fandango At Home)
@@ -77,7 +76,7 @@
 
 ## Source status
 - ✅ `denton-library`: 1 observation(s)
-- ✅ `cloudlibrary`: 1 observation(s)
+- ✅ `cloudlibrary`: 2 observation(s)
 - ✅ `cloudlibrary-lewisville`: 2 observation(s)
 - ✅ `lewisville-print`: 3 observation(s)
 - ✅ `libby-fortworth`: 2 observation(s)
@@ -87,11 +86,11 @@
 - ✅ `inwood`: 3 observation(s)
 - ✅ `advance-screenings`: 0 observation(s)
 - ✅ `cinemark`: 0 observation(s)
-- ❌ `amc` (failing 109d, 215 runs): RuntimeError: AMC Stonebriar 24: HTTP 403; AMC Grapevine Mills 30: HTTP 403; AMC Northpark 15: HTTP 403
-- ✅ `tmdb-streaming`: 25 observation(s)
+- ❌ `amc` (failing 110d, 216 runs): RuntimeError: AMC Stonebriar 24: HTTP 403; AMC Grapevine Mills 30: HTTP 403; AMC Northpark 15: HTTP 403
+- ✅ `tmdb-streaming`: 24 observation(s)
 
 ## Still looking (2)
 On the watchlist, not matched at any source yet. This is the normal resting place for a new or forthcoming title: it waits here until a library buys a copy or a theater books a date.
-- Attention-Seeking Behavior: A Novel — Varfis-van Warmelo, Aea — waiting 162d · nothing this whole time, so check the spelling
-- Peck and Peck — Garmus — waiting 140d · nothing this whole time, so check the spelling
+- Attention-Seeking Behavior: A Novel — Varfis-van Warmelo, Aea — waiting 163d · nothing this whole time, so check the spelling
+- Peck and Peck — Garmus — waiting 141d · nothing this whole time, so check the spelling
 
