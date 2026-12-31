@@ -1,23 +1,20 @@
-# Media tracker report — 2026-12-30 20:12 UTC
+# Media tracker report — 2026-12-31 03:33 UTC
 
-## New sightings (4)
-- **Digger (2026)**: "Digger" available to buy (Amazon Video, Google Play Movies, YouTube, Fandango At Home) — [link](https://www.themoviedb.org/movie/1248832)
-- **Partita — Kingsolver**: audiobook (CD) in denton library catalog — all 45 out, 140 holds — [link](https://denton.bibliocommons.com/v2/search?query=Partita%20Kingsolver&searchType=smart)
-- **wild horse nine (2026)**: "wild horse nine" available to buy (Fandango At Home) — [link](https://www.themoviedb.org/movie/891621)
-- **wild horse nine (2026)**: "wild horse nine" digital release: 2027-01-05 — [link](https://www.themoviedb.org/movie/891621)
+## New sightings (0)
+- nothing new this run
 
 ## All current sightings (50)
 - **Partita — Kingsolver**
   - reading: print book in Lewisville library catalog — 1 on shelf · a copy on the Lucky Day shelf, no hold needed · Kingsolver, Barbara, author.
     - also: large print book in Lewisville library catalog — checked out
-    - also: print book in denton library catalog — all 7 out, 11 holds
+    - also: print book in denton library catalog — all 7 out, 10 holds
     - also: ebook in cloudLibrary catalog (Denton) — 0/5 available, 17 holds (~3 mo)
     - also: ebook in cloudLibrary catalog (Lewisville) — 0/1 available, 3 holds (~3 mo)
-    - also: ebook in Libby catalog (Fort Worth) — 0/22 available, 168 holds (~4 mo)
+    - also: ebook in Libby catalog (Fort Worth) — 0/22 available, 167 holds (~4 mo)
     - also: ebook in Libby catalog (Houston) — 0/18 available, 487 holds (~1 yr)
   - listening: audiobook in cloudLibrary catalog (Denton) — 0/1 available (~3 wk) · Kingsolver, Barbara, Tusing, Megan
     - also: audiobook (CD) in denton library catalog — all 45 out, 140 holds
-    - also: audiobook in Libby catalog (Fort Worth) — 0/21 available, 135 holds (~3 mo)
+    - also: audiobook in Libby catalog (Fort Worth) — 0/21 available, 134 holds (~3 mo)
     - also: audiobook in cloudLibrary catalog (Lewisville) — 0/1 available, 11 holds (~8 mo)
     - also: audiobook in Libby catalog (Houston) — 0/16 available, 447 holds (~1.1 yr)
   - sync: gap 21d > 21d loan — suspend the reading hold ~21d for listening
@@ -35,7 +32,7 @@
 - **dune part 3 (2026)**
   - Angelika Dallas: "DUNE: PART THREE" playing at Angelika Dallas (2026-12-30, 2026-12-31, 2027-01-01, 2027-01-02)
 - **wild horse nine (2026)**
-  - Angelika Dallas: "WILD HORSE NINE" playing at Angelika Dallas (2026-12-30, 2026-12-31, 2027-01-01, 2027-01-02)
+  - Angelika Dallas: "WILD HORSE NINE" playing at Angelika Dallas (2026-12-31, 2027-01-01, 2027-01-02, 2027-01-03)
   - "wild horse nine" available to buy (Fandango At Home)
   - "wild horse nine" digital release: 2027-01-05
 - **la bola negra**
@@ -94,7 +91,7 @@
 - ✅ `inwood`: 3 observation(s)
 - ✅ `advance-screenings`: 0 observation(s)
 - ✅ `cinemark`: 0 observation(s)
-- ❌ `amc` (failing 111d, 218 runs): RuntimeError: AMC Stonebriar 24: HTTP 403; AMC Grapevine Mills 30: HTTP 403; AMC Northpark 15: HTTP 403
+- ❌ `amc` (failing 112d, 219 runs): RuntimeError: AMC Stonebriar 24: HTTP 403; AMC Grapevine Mills 30: HTTP 403; AMC Northpark 15: HTTP 403
 - ✅ `tmdb-streaming`: 27 observation(s)
 
 ## Still looking (2)
