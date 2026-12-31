@@ -1,4 +1,4 @@
-# Media tracker report — 2026-12-31 03:33 UTC
+# Media tracker report — 2026-12-31 20:30 UTC
 
 ## New sightings (0)
 - nothing new this run
@@ -7,17 +7,17 @@
 - **Partita — Kingsolver**
   - reading: print book in Lewisville library catalog — 1 on shelf · a copy on the Lucky Day shelf, no hold needed · Kingsolver, Barbara, author.
     - also: large print book in Lewisville library catalog — checked out
-    - also: print book in denton library catalog — all 7 out, 10 holds
+    - also: print book in denton library catalog — all 7 out, 9 holds
     - also: ebook in cloudLibrary catalog (Denton) — 0/5 available, 17 holds (~3 mo)
     - also: ebook in cloudLibrary catalog (Lewisville) — 0/1 available, 3 holds (~3 mo)
     - also: ebook in Libby catalog (Fort Worth) — 0/22 available, 167 holds (~4 mo)
     - also: ebook in Libby catalog (Houston) — 0/18 available, 487 holds (~1 yr)
-  - listening: audiobook in cloudLibrary catalog (Denton) — 0/1 available (~3 wk) · Kingsolver, Barbara, Tusing, Megan
+  - listening: audiobook in cloudLibrary catalog (Denton) — 0/1 available, 1 hold (~6 wk) · Kingsolver, Barbara, Tusing, Megan
     - also: audiobook (CD) in denton library catalog — all 45 out, 140 holds
-    - also: audiobook in Libby catalog (Fort Worth) — 0/21 available, 134 holds (~3 mo)
+    - also: audiobook in Libby catalog (Fort Worth) — 0/21 available, 132 holds (~3 mo)
     - also: audiobook in cloudLibrary catalog (Lewisville) — 0/1 available, 11 holds (~8 mo)
-    - also: audiobook in Libby catalog (Houston) — 0/16 available, 447 holds (~1.1 yr)
-  - sync: gap 21d > 21d loan — suspend the reading hold ~21d for listening
+    - also: audiobook in Libby catalog (Houston) — 0/16 available, 448 holds (~1.1 yr)
+  - sync: gap 42d > 21d loan — suspend the reading hold ~42d for listening
 - **We Were Forbidden — Harpman, Jacqueline, Schwartz, Ros**
   - reading: print book in Lewisville library catalog — 1 on shelf · Harpman, Jacqueline, author.
 - **All of a Sudden (2026)**
@@ -28,9 +28,9 @@
 - **Artificial (2026)**
   - Angelika Dallas: "ARTIFICIAL" playing at Angelika Dallas (2027-01-07, 2027-01-08, 2027-01-09, 2027-01-10)
 - **The Debut (2026)**
-  - Angelika Dallas: "THE DEBUT" playing at Angelika Dallas (2026-12-30, 2026-12-31, 2027-01-01, 2027-01-02)
+  - Angelika Dallas: "THE DEBUT" playing at Angelika Dallas (2026-12-31, 2027-01-01, 2027-01-02, 2027-01-03)
 - **dune part 3 (2026)**
-  - Angelika Dallas: "DUNE: PART THREE" playing at Angelika Dallas (2026-12-30, 2026-12-31, 2027-01-01, 2027-01-02)
+  - Angelika Dallas: "DUNE: PART THREE" playing at Angelika Dallas (2026-12-31, 2027-01-01, 2027-01-02, 2027-01-03)
 - **wild horse nine (2026)**
   - Angelika Dallas: "WILD HORSE NINE" playing at Angelika Dallas (2026-12-31, 2027-01-01, 2027-01-02, 2027-01-03)
   - "wild horse nine" available to buy (Fandango At Home)
@@ -57,7 +57,7 @@
   - "Oasis: Don't Look Back in Anger" now streaming on Disney Plus
   - "Oasis: Don't Look Back in Anger" now streaming on Hulu
 - **Digger (2026)**
-  - "Digger" available to buy (Amazon Video, Google Play Movies, YouTube, Fandango At Home)
+  - "Digger" available to buy (Amazon Video, Apple TV Store, Google Play Movies, YouTube, Fandango At Home)
 - **Fatherland (2026)**
   - "Fatherland" available to rent (Amazon Video, Apple TV Store, Fandango At Home)
   - "Fatherland" available to buy (Amazon Video, Apple TV Store, Fandango At Home)
@@ -76,7 +76,7 @@
   - "club kid" available to rent (Amazon Video, Apple TV Store, Google Play Movies, YouTube, Fandango At Home, Plex)
   - "club kid" available to buy (Amazon Video, Apple TV Store, Google Play Movies, YouTube, Fandango At Home)
 - **fjord (2026)**
-  - "fjord" available to rent (Amazon Video, Apple TV Store, Google Play Movies, YouTube, Fandango At Home, Plex)
+  - "fjord" available to rent (Amazon Video, Apple TV Store, Google Play Movies, YouTube, Fandango At Home)
   - "fjord" available to buy (Amazon Video, Apple TV Store, Google Play Movies, YouTube, Fandango At Home)
 
 ## Source status
@@ -91,11 +91,11 @@
 - ✅ `inwood`: 3 observation(s)
 - ✅ `advance-screenings`: 0 observation(s)
 - ✅ `cinemark`: 0 observation(s)
-- ❌ `amc` (failing 112d, 219 runs): RuntimeError: AMC Stonebriar 24: HTTP 403; AMC Grapevine Mills 30: HTTP 403; AMC Northpark 15: HTTP 403
+- ❌ `amc` (failing 112d, 220 runs): RuntimeError: AMC Stonebriar 24: HTTP 403; AMC Grapevine Mills 30: HTTP 403; AMC Northpark 15: HTTP 403
 - ✅ `tmdb-streaming`: 27 observation(s)
 
 ## Still looking (2)
 On the watchlist, not matched at any source yet. This is the normal resting place for a new or forthcoming title: it waits here until a library buys a copy or a theater books a date.
-- Attention-Seeking Behavior: A Novel — Varfis-van Warmelo, Aea — waiting 164d · nothing this whole time, so check the spelling
-- Peck and Peck — Garmus — waiting 142d · nothing this whole time, so check the spelling
+- Attention-Seeking Behavior: A Novel — Varfis-van Warmelo, Aea — waiting 165d · nothing this whole time, so check the spelling
+- Peck and Peck — Garmus — waiting 143d · nothing this whole time, so check the spelling
 
