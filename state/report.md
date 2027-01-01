@@ -1,23 +1,23 @@
-# Media tracker report — 2026-12-31 20:30 UTC
+# Media tracker report — 2027-01-01 03:41 UTC
 
 ## New sightings (0)
 - nothing new this run
 
 ## All current sightings (50)
 - **Partita — Kingsolver**
-  - reading: print book in Lewisville library catalog — 1 on shelf · a copy on the Lucky Day shelf, no hold needed · Kingsolver, Barbara, author.
-    - also: large print book in Lewisville library catalog — checked out
+  - reading: large print book in Lewisville library catalog — checked out · Kingsolver, Barbara, author.
     - also: print book in denton library catalog — all 7 out, 9 holds
     - also: ebook in cloudLibrary catalog (Denton) — 0/5 available, 17 holds (~3 mo)
     - also: ebook in cloudLibrary catalog (Lewisville) — 0/1 available, 3 holds (~3 mo)
-    - also: ebook in Libby catalog (Fort Worth) — 0/22 available, 167 holds (~4 mo)
+    - also: print book in Lewisville library catalog — all 5 out, 22 holds · Lucky Day copy, currently out
+    - also: ebook in Libby catalog (Fort Worth) — 0/22 available, 168 holds (~4 mo)
     - also: ebook in Libby catalog (Houston) — 0/18 available, 487 holds (~1 yr)
   - listening: audiobook in cloudLibrary catalog (Denton) — 0/1 available, 1 hold (~6 wk) · Kingsolver, Barbara, Tusing, Megan
     - also: audiobook (CD) in denton library catalog — all 45 out, 140 holds
-    - also: audiobook in Libby catalog (Fort Worth) — 0/21 available, 132 holds (~3 mo)
+    - also: audiobook in Libby catalog (Fort Worth) — 0/21 available, 131 holds (~3 mo)
     - also: audiobook in cloudLibrary catalog (Lewisville) — 0/1 available, 11 holds (~8 mo)
-    - also: audiobook in Libby catalog (Houston) — 0/16 available, 448 holds (~1.1 yr)
-  - sync: gap 42d > 21d loan — suspend the reading hold ~42d for listening
+    - also: audiobook in Libby catalog (Houston) — 0/16 available, 450 holds (~1.1 yr)
+  - sync: gap 21d > 21d loan — suspend the reading hold ~21d for listening
 - **We Were Forbidden — Harpman, Jacqueline, Schwartz, Ros**
   - reading: print book in Lewisville library catalog — 1 on shelf · Harpman, Jacqueline, author.
 - **All of a Sudden (2026)**
@@ -32,7 +32,7 @@
 - **dune part 3 (2026)**
   - Angelika Dallas: "DUNE: PART THREE" playing at Angelika Dallas (2026-12-31, 2027-01-01, 2027-01-02, 2027-01-03)
 - **wild horse nine (2026)**
-  - Angelika Dallas: "WILD HORSE NINE" playing at Angelika Dallas (2026-12-31, 2027-01-01, 2027-01-02, 2027-01-03)
+  - Angelika Dallas: "WILD HORSE NINE" playing at Angelika Dallas (2027-01-01, 2027-01-02, 2027-01-03, 2027-01-04)
   - "wild horse nine" available to buy (Fandango At Home)
   - "wild horse nine" digital release: 2027-01-05
 - **la bola negra**
@@ -91,7 +91,7 @@
 - ✅ `inwood`: 3 observation(s)
 - ✅ `advance-screenings`: 0 observation(s)
 - ✅ `cinemark`: 0 observation(s)
-- ❌ `amc` (failing 112d, 220 runs): RuntimeError: AMC Stonebriar 24: HTTP 403; AMC Grapevine Mills 30: HTTP 403; AMC Northpark 15: HTTP 403
+- ❌ `amc` (failing 113d, 221 runs): RuntimeError: AMC Stonebriar 24: HTTP 403; AMC Grapevine Mills 30: HTTP 403; AMC Northpark 15: HTTP 403
 - ✅ `tmdb-streaming`: 27 observation(s)
 
 ## Still looking (2)
