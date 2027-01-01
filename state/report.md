@@ -1,22 +1,22 @@
-# Media tracker report — 2027-01-01 03:41 UTC
+# Media tracker report — 2027-01-01 20:47 UTC
 
 ## New sightings (0)
 - nothing new this run
 
-## All current sightings (50)
+## All current sightings (48)
 - **Partita — Kingsolver**
   - reading: large print book in Lewisville library catalog — checked out · Kingsolver, Barbara, author.
     - also: print book in denton library catalog — all 7 out, 9 holds
     - also: ebook in cloudLibrary catalog (Denton) — 0/5 available, 17 holds (~3 mo)
-    - also: ebook in cloudLibrary catalog (Lewisville) — 0/1 available, 3 holds (~3 mo)
     - also: print book in Lewisville library catalog — all 5 out, 22 holds · Lucky Day copy, currently out
-    - also: ebook in Libby catalog (Fort Worth) — 0/22 available, 168 holds (~4 mo)
-    - also: ebook in Libby catalog (Houston) — 0/18 available, 487 holds (~1 yr)
+    - also: ebook in cloudLibrary catalog (Lewisville) — 0/1 available, 4 holds (~4 mo)
+    - also: ebook in Libby catalog (Fort Worth) — 0/22 available, 169 holds (~4 mo)
+    - also: ebook in Libby catalog (Houston) — 0/18 available, 486 holds (~1 yr)
   - listening: audiobook in cloudLibrary catalog (Denton) — 0/1 available, 1 hold (~6 wk) · Kingsolver, Barbara, Tusing, Megan
     - also: audiobook (CD) in denton library catalog — all 45 out, 140 holds
-    - also: audiobook in Libby catalog (Fort Worth) — 0/21 available, 131 holds (~3 mo)
+    - also: audiobook in Libby catalog (Fort Worth) — 0/21 available, 132 holds (~3 mo)
     - also: audiobook in cloudLibrary catalog (Lewisville) — 0/1 available, 11 holds (~8 mo)
-    - also: audiobook in Libby catalog (Houston) — 0/16 available, 450 holds (~1.1 yr)
+    - also: audiobook in Libby catalog (Houston) — 0/16 available, 452 holds (~1.1 yr)
   - sync: gap 21d > 21d loan — suspend the reading hold ~21d for listening
 - **We Were Forbidden — Harpman, Jacqueline, Schwartz, Ros**
   - reading: print book in Lewisville library catalog — 1 on shelf · Harpman, Jacqueline, author.
@@ -28,21 +28,20 @@
 - **Artificial (2026)**
   - Angelika Dallas: "ARTIFICIAL" playing at Angelika Dallas (2027-01-07, 2027-01-08, 2027-01-09, 2027-01-10)
 - **The Debut (2026)**
-  - Angelika Dallas: "THE DEBUT" playing at Angelika Dallas (2026-12-31, 2027-01-01, 2027-01-02, 2027-01-03)
+  - Angelika Dallas: "THE DEBUT" playing at Angelika Dallas (2027-01-01, 2027-01-02, 2027-01-03, 2027-01-04)
 - **dune part 3 (2026)**
-  - Angelika Dallas: "DUNE: PART THREE" playing at Angelika Dallas (2026-12-31, 2027-01-01, 2027-01-02, 2027-01-03)
+  - Angelika Dallas: "DUNE: PART THREE" playing at Angelika Dallas (2027-01-01, 2027-01-02, 2027-01-03, 2027-01-04)
 - **wild horse nine (2026)**
   - Angelika Dallas: "WILD HORSE NINE" playing at Angelika Dallas (2027-01-01, 2027-01-02, 2027-01-03, 2027-01-04)
-  - "wild horse nine" available to buy (Fandango At Home)
   - "wild horse nine" digital release: 2027-01-05
 - **la bola negra**
-  - Landmark Inwood Theatre, Dallas: "La Bola Negra" playing at Landmark Inwood Theatre, Dallas (since 2026-12-18)
+  - Landmark Inwood Theatre, Dallas: "La Bola Negra" playing at Landmark Inwood Theatre, Dallas (since 2026-12-25)
   - "la bola negra" now streaming on Netflix
 - **Possible Love (2026)**
-  - Landmark Inwood Theatre, Dallas: "Possible Love" playing at Landmark Inwood Theatre, Dallas (since 2026-12-19)
+  - Landmark Inwood Theatre, Dallas: "Possible Love" playing at Landmark Inwood Theatre, Dallas (since 2026-12-25)
   - "Possible Love" now streaming on Netflix
 - **The Further Mis-Adventures of Cliff Booth (2026)**
-  - Landmark Inwood Theatre, Dallas: "The Further Mis-Adventures of Cliff Booth" playing at Landmark Inwood Theatre, Dallas (since 2026-12-18)
+  - Landmark Inwood Theatre, Dallas: "The Further Mis-Adventures of Cliff Booth" playing at Landmark Inwood Theatre, Dallas (since 2026-12-25)
   - "The Further Mis-Adventures of Cliff Booth" now streaming on Netflix
 - **The History of Concrete (2026)**
   - "The History of Concrete" available to rent (Amazon Video, Apple TV Store, Google Play Movies, YouTube, Fandango At Home, Plex)
@@ -64,7 +63,6 @@
 - **Ink (2026)**
   - "Ink" digital release: 2027-01-08
 - **Whalefall (2026)**
-  - "Whalefall" available to rent (Apple TV Store, Fandango At Home)
   - "Whalefall" available to buy (Amazon Video, Apple TV Store, Fandango At Home)
 - **teenage sex and death at camp miasma (2026)**
   - "teenage sex and death at camp miasma" available to rent (Amazon Video, Apple TV Store, Fandango At Home)
@@ -91,11 +89,11 @@
 - ✅ `inwood`: 3 observation(s)
 - ✅ `advance-screenings`: 0 observation(s)
 - ✅ `cinemark`: 0 observation(s)
-- ❌ `amc` (failing 113d, 221 runs): RuntimeError: AMC Stonebriar 24: HTTP 403; AMC Grapevine Mills 30: HTTP 403; AMC Northpark 15: HTTP 403
-- ✅ `tmdb-streaming`: 27 observation(s)
+- ❌ `amc` (failing 113d, 222 runs): RuntimeError: AMC Stonebriar 24: HTTP 403; AMC Grapevine Mills 30: HTTP 403; AMC Northpark 15: HTTP 403
+- ✅ `tmdb-streaming`: 25 observation(s)
 
 ## Still looking (2)
 On the watchlist, not matched at any source yet. This is the normal resting place for a new or forthcoming title: it waits here until a library buys a copy or a theater books a date.
-- Attention-Seeking Behavior: A Novel — Varfis-van Warmelo, Aea — waiting 165d · nothing this whole time, so check the spelling
-- Peck and Peck — Garmus — waiting 143d · nothing this whole time, so check the spelling
+- Attention-Seeking Behavior: A Novel — Varfis-van Warmelo, Aea — waiting 166d · nothing this whole time, so check the spelling
+- Peck and Peck — Garmus — waiting 144d · nothing this whole time, so check the spelling
 
