@@ -1,4 +1,4 @@
-# Media tracker report — 2027-01-01 20:47 UTC
+# Media tracker report — 2027-01-02 03:16 UTC
 
 ## New sightings (0)
 - nothing new this run
@@ -7,14 +7,14 @@
 - **Partita — Kingsolver**
   - reading: large print book in Lewisville library catalog — checked out · Kingsolver, Barbara, author.
     - also: print book in denton library catalog — all 7 out, 9 holds
-    - also: ebook in cloudLibrary catalog (Denton) — 0/5 available, 17 holds (~3 mo)
+    - also: ebook in cloudLibrary catalog (Denton) — 0/5 available, 16 holds (~2 mo)
     - also: print book in Lewisville library catalog — all 5 out, 22 holds · Lucky Day copy, currently out
-    - also: ebook in cloudLibrary catalog (Lewisville) — 0/1 available, 4 holds (~4 mo)
-    - also: ebook in Libby catalog (Fort Worth) — 0/22 available, 169 holds (~4 mo)
-    - also: ebook in Libby catalog (Houston) — 0/18 available, 486 holds (~1 yr)
+    - also: ebook in Libby catalog (Fort Worth) — 0/22 available, 168 holds (~4 mo)
+    - also: ebook in cloudLibrary catalog (Lewisville) — 0/1 available, 5 holds (~4 mo)
+    - also: ebook in Libby catalog (Houston) — 0/18 available, 488 holds (~1 yr)
   - listening: audiobook in cloudLibrary catalog (Denton) — 0/1 available, 1 hold (~6 wk) · Kingsolver, Barbara, Tusing, Megan
     - also: audiobook (CD) in denton library catalog — all 45 out, 140 holds
-    - also: audiobook in Libby catalog (Fort Worth) — 0/21 available, 132 holds (~3 mo)
+    - also: audiobook in Libby catalog (Fort Worth) — 0/21 available, 133 holds (~3 mo)
     - also: audiobook in cloudLibrary catalog (Lewisville) — 0/1 available, 11 holds (~8 mo)
     - also: audiobook in Libby catalog (Houston) — 0/16 available, 452 holds (~1.1 yr)
   - sync: gap 21d > 21d loan — suspend the reading hold ~21d for listening
@@ -89,7 +89,7 @@
 - ✅ `inwood`: 3 observation(s)
 - ✅ `advance-screenings`: 0 observation(s)
 - ✅ `cinemark`: 0 observation(s)
-- ❌ `amc` (failing 113d, 222 runs): RuntimeError: AMC Stonebriar 24: HTTP 403; AMC Grapevine Mills 30: HTTP 403; AMC Northpark 15: HTTP 403
+- ❌ `amc` (failing 114d, 223 runs): RuntimeError: AMC Stonebriar 24: HTTP 403; AMC Grapevine Mills 30: HTTP 403; AMC Northpark 15: HTTP 403
 - ✅ `tmdb-streaming`: 25 observation(s)
 
 ## Still looking (2)
